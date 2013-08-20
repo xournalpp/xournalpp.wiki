@@ -1,1 +1,1 @@
-Welcome to the xournalpp wiki!
+Welcome to the xournalpp wiki! Once more work is done on this project, this might be a more comprehensive guide to installing and running xournalpp.
