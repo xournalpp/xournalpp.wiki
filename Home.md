@@ -1,1 +1,31 @@
 Welcome to the xournalpp wiki! Once more work is done on this project, this might be a more comprehensive guide to installing and running xournalpp.
+
+For now, the easiest way to compile is to clone the source:
+
+```bash
+git clone http://github.com/xournalpp/xournalpp
+cd xournalpp
+./configure && make
+./src/xournalpp
+```
+
+In order to enable the Mathtex feature, to insert LaTeX objects into your documents, you will need to add a compile flag as follows. Ensure that you have mathtex as an executable on your system (i.e. which mathtex should return something).
+
+```
+./configure --enable-mathtex && make
+```
+
+If you encounter poppler errors on compile, it's probably because your Unix system's install has a newer package of poppler (>0.12). Experimentally, you can use the branch of xournalpp with included poppler-0.12.4. You'll need to grab some dependencies, like
+
+```bash
+libpng-dev libjpeg-dev libopenjpeg-dev zlib-dev liblcms-dev
+```
+
+Then, after cloning the repository,
+
+```bash
+cd xournalpp
+git checkout addpoppler
+./configure --enable-mathtex && make
+./src/xournalpp
+```
