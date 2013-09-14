@@ -29,3 +29,11 @@ git checkout addpoppler
 ./configure --enable-mathtex && make
 ./src/xournalpp
 ```
+
+If this returns the missing config.sub error, you have a different version of automake and should perform this:
+
+```bash
+cd src/pdf/popplerdirect/poppler-0.24.1/
+autoreconf
+automake --add-missing
+```
