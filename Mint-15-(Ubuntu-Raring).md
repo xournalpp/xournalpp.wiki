@@ -4,8 +4,9 @@ First, prepare the operating system with the necessary packages needed. The init
 
 ```bash
 sudo apt-get install libopenjpeg-dev libgtk2.0-dev libfontconfig-dev libpng-dev libjpeg-dev \
-                     automake git mathtex libglade2-dev librsvg2-dev liblcms-dev
+                     automake git mathtex libglade2-dev librsvg2-dev liblcms-dev intltool
 git clone http://github.com/xournalpp/xournalpp
 cd xournalpp
+git checkout addpoppler
 ./configure --enable-mathtex && make
 ```
