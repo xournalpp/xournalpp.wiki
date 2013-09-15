@@ -1,4 +1,4 @@
-## Install from Source
+### Install from Source
 
 First, prepare the operating system with the necessary packages needed. The initial apt-get command will probably take quite a while and use about 500Mb of space (this is because we are installing mathtex, which requires latex, which is quite a large package). If you are space-conscious, just remove the ```mathtex``` package from apt-get and configure without ```--enable-mathtex```.
 
@@ -10,3 +10,18 @@ cd xournalpp
 git checkout addpoppler
 ./configure --enable-mathtex && make
 ```
+You may launch the program by running ```xournalpp``` from the src directory, or you may perform ```sudo make install``` to install the program into your search path.
+
+For the time being, there is a bug in the Mint 15 install for mathtex. You can see this if the Add/Edit Tex command hangs in xournalpp. If so, do this:
+
+```bash
+sudo apt-get remove mathtex
+cd xournalpp/src/mathtex
+cc mathtex.c -DLATEX=\\"$(which latex)\\"  \
+              -DDVIPNG=\\"$(which dvipng)\\"  \
+              -o mathtex.cgi
+sudo cp mathtex.cgi /usr/bin/mathtex
+```
+
+### Binaries
+Currently we have no precompiled binaries. These are coming soon, however.
