@@ -1,5 +1,8 @@
-Welcome to the xournalpp wiki! Once more work is done on this project, this might be a more comprehensive guide to installing and running xournalpp.
+Welcome to the xournalpp wiki! Follow the links for specific installation guides or see below for a general quick install.
 
+<a href="https://github.com/xournalpp/xournalpp/wiki/Mint-15-(Ubuntu-Raring)">Installation on Mint 15/Ubuntu Raring</a>
+
+### Quick Install
 For now, the easiest way to compile is to clone the source:
 
 ```bash
