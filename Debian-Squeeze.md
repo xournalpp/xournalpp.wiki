@@ -13,4 +13,4 @@ You may launch the program by running ```xournalpp``` from the src directory, or
 
 
 ### Binaries
-Currently we have no precompiled binaries. These are coming soon, however.
+See <a href="https://github.com/xournalpp/xournalpp/releases">releases</a> for Debian (x86_64 only at this time) binaries.
