@@ -12,4 +12,4 @@ sudo make install
 ```
 
 ### Binaries
-Currently we have no precompiled binaries. These are coming soon, however.
+See <a href="https://github.com/xournalpp/xournalpp/releases">releases</a> for Debian Jessie (i386 only at this time) binaries.
