@@ -4,6 +4,8 @@ Welcome to the xournalpp wiki! Follow the links for specific installation guides
 
 <a href="https://github.com/xournalpp/xournalpp/wiki/Ubuntu-Natty">Installation on Ubuntu Natty</a>
 
+<a href="https://github.com/xournalpp/xournalpp/wiki/Debian-Jessie">Installation on Debian Jessie</a>
+
 <a href="https://github.com/xournalpp/xournalpp/wiki/Debian-Squeeze">Installation on Debian Squeeze</a>
 
 ### Quick Install
