@@ -12,7 +12,9 @@ git checkout addpoppler
 ```
 You may launch the program by running ```xournalpp``` from the src directory, or you may perform ```sudo make install``` to install the program into your search path.
 
-For the time being, there is a bug in the Mint 15 install for mathtex. You can see this if the Add/Edit Tex command hangs in xournalpp. If so, do this:
+If there is the problem ```aclocal-1.14: command not found```, run ```autoreconf``` in the xournalpp/ directory. Ignoring the libtoolize error that may appear should be OK, just remake.
+
+If the Add/Edit Tex command doesn't work because you haven't done a ```sudo make install``` you can build it from scratch with:
 
 ```bash
 sudo apt-get remove mathtex
