@@ -20,7 +20,7 @@ cd xournalpp/src/mathtex
 cc mathtex.c -DLATEX=\\"$(which latex)\\"  \
               -DDVIPNG=\\"$(which dvipng)\\"  \
               -o mathtex.cgi
-sudo cp mathtex.cgi /usr/bin/mathtex
+sudo cp mathtex.cgi /usr/bin/mathtex-xournalpp.cgi
 ```
 
 ### Binaries
