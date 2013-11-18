@@ -46,3 +46,9 @@ cd src/pdf/popplerdirect/poppler-0.24.1/
 autoreconf
 automake --add-missing
 ```
+
+### Screenshots
+
+<a href="http://i.imgur.com/awHSGG9.png"><img src="http://i.imgur.com/awHSGG9s.png">    </a> 
+<a href="http://i.imgur.com/Muc4nmw.png"><img src="http://i.imgur.com/Muc4nmws.png">    </a>
+<a href="http://i.imgur.com/3uxu40d.png"><img src="http://i.imgur.com/3uxu40ds.png">    </a>
