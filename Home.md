@@ -1,5 +1,7 @@
 Welcome to the xournalpp wiki! Follow the links for specific installation guides or see below for a general quick install.
 
+<a href="https://github.com/xournalpp/xournalpp/wiki/Ubuntu-13.10-Saucy-Salamander">Installation on Ubuntu Saucy</a>
+
 <a href="https://github.com/xournalpp/xournalpp/wiki/Mint-15-(Ubuntu-Raring)">Installation on Mint 15/Ubuntu Raring</a>
 
 <a href="https://github.com/xournalpp/xournalpp/wiki/Ubuntu-Natty">Installation on Ubuntu Natty</a>
