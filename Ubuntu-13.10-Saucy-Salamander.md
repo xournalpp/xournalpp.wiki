@@ -8,14 +8,16 @@ sudo apt-get install libgtk2.0-dev libfontconfig-dev libpng-dev libjpeg-turbo8-d
 git clone http://github.com/xournalpp/xournalpp
 cd xournalpp
 git checkout addpoppler
+```
+At this point you will have to edit the line in ```src/pdf/popplerdirect/workaround/workaround.sh``` that contains the command ```--enable-libopenjpeg```. Remove those words from that command. Then,
+```
+autoreconf
 ./configure --enable-mathtex && make
 ```
-Note that this system provides a choice only between libjpeg-dev and libjpeg-turbo8-dev. There is no libopenjpeg-dev. I tried using libjpeg-turbo8-dev in order to simulate some systems which don't have a libjpeg-dev (independent JPEG) library package (i.e. Arch).
+Note that this OS provides a choice only between libjpeg-dev and libjpeg-turbo8-dev. There is no libopenjpeg-dev. I tried using libjpeg-turbo8-dev in order to simulate some systems which don't have a libjpeg-dev (independent JPEG) library package (i.e. Arch).
 
 
 You may launch the program by running ```xournalpp``` from the src directory, or you may perform ```sudo make install``` to install the program into your search path.
-
-If there is the problem ```aclocal-1.14: command not found```, run ```autoreconf``` in the xournalpp/ directory. Ignoring the libtoolize error that may appear should be OK, just remake.
 
 If the Add/Edit Tex command doesn't work because you haven't done a ```sudo make install``` you can build it from scratch with:
 
@@ -27,6 +29,8 @@ cc mathtex.c -DLATEX=\\"$(which latex)\\"  \
               -o mathtex.cgi
 sudo cp mathtex.cgi /usr/bin/mathtex-xournalpp.cgi
 ```
+
+I haven't tested mathtex on this install, so if you find discrepancies let me know!
 
 ### Binaries
 Currently we have no precompiled binaries. These are coming soon, however.
