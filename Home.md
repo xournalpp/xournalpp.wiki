@@ -10,6 +10,9 @@ Welcome to the xournalpp wiki! Follow the links for specific installation guides
 
 <a href="https://github.com/xournalpp/xournalpp/wiki/Debian-Squeeze">Installation on Debian Squeeze</a>
 
+<a href="https://github.com/xournalpp/xournalpp/wiki/Arch-20131101">Installation on Arch Linux</a>
+
+
 ### Quick Install
 For now, the easiest way to compile is to clone the source:
 
