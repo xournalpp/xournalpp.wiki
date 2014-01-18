@@ -19,7 +19,7 @@ For now, the easiest way to compile is to clone the source:
 ```bash
 git clone http://github.com/xournalpp/xournalpp
 cd xournalpp
-./configure && make
+autoreconf && ./configure && make
 ./src/xournalpp
 ```
 
