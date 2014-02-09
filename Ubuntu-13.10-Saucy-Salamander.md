@@ -12,9 +12,10 @@ git checkout addpoppler
 autoreconf
 ./configure --enable-mathtex
 ```
-At this point you will have to edit the line in ```src/pdf/popplerdirect/workaround/workaround.sh``` that contains the command ```--enable-libopenjpeg```. Remove those words from that command. Then,
+At this point you will have to edit the line in ```src/pdf/popplerdirect/workaround/workaround.sh.in``` that contains the command ```--enable-libopenjpeg```. Remove those words from that command. Then,
 ```
 autoreconf
+./configure --enable-mathtex
 make
 ```
 Note that this OS provides a choice only between libjpeg-dev and libjpeg-turbo8-dev. There is no libopenjpeg-dev. I tried using libjpeg-turbo8-dev in order to simulate some systems which don't have a libjpeg-dev (independent JPEG) library package (i.e. Arch).
