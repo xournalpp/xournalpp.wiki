@@ -1,3 +1,6 @@
+### Binaries
+See <a href="https://github.com/xournalpp/xournalpp/releases">releases</a> for Debian binaries.
+
 ### Install from Source
 
 #### Debian Live CD
@@ -24,7 +27,3 @@ cd xournalpp
 ./configure --enable-mathtex && make
 ```
 You may launch the program by running ```xournalpp``` from the src directory, or you may perform ```sudo make install``` to install the program into your search path. In order for LaTeX to work, you will either have to symlink your regular mathtex package into /usr/bin/mathtex-xournalpp.cgi or else use ```make install``` in order to set that up with the internally compiled version.
-
-
-### Binaries
-See <a href="https://github.com/xournalpp/xournalpp/releases">releases</a> for Debian binaries.
