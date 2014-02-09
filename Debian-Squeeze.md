@@ -1,5 +1,19 @@
 ### Install from Source
 
+#### Debian Live CD
+Since the live CD has a few packages already installed by default, we only need to do the following:
+```bash
+sudo apt-get install git automake intltool libgtk2.0-dev librsvg2-dev libpoppler-glib-dev libglade2-dev
+git clone https://github.com/xournalpp/xournalpp
+cd xournalpp
+autoreconf
+./configure
+make
+sudo make install
+```
+This will install the version without mathtex.
+
+#### General Debian System
 First, prepare the operating system with the necessary packages needed. The initial apt-get command will probably take quite a while and use about 500Mb of space (this is because we are installing mathtex, which requires latex, which is quite a large package). If you are space-conscious, just remove the ```mathtex``` package from apt-get and configure without ```--enable-mathtex```.
 
 ```bash
