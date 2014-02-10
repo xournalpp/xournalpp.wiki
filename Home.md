@@ -15,7 +15,13 @@ Welcome to the xournalpp wiki! Follow the links for specific installation guides
 <a href="https://github.com/xournalpp/xournalpp/wiki/Arch-20131101">Installation on Arch Linux</a>
 
 
-### Quick Install
+### Screenshots
+
+<a href="http://i.imgur.com/awHSGG9.png"><img src="http://i.imgur.com/awHSGG9s.png">    </a> 
+<a href="http://i.imgur.com/Muc4nmw.png"><img src="http://i.imgur.com/Muc4nmws.png">    </a>
+<a href="http://i.imgur.com/3uxu40d.png"><img src="http://i.imgur.com/3uxu40ds.png">    </a>
+
+### Generic Install
 For now, the easiest way to compile is to clone the source:
 
 ```bash
@@ -53,9 +59,3 @@ cd src/pdf/popplerdirect/poppler-0.24.1/
 autoreconf
 automake --add-missing
 ```
-
-### Screenshots
-
-<a href="http://i.imgur.com/awHSGG9.png"><img src="http://i.imgur.com/awHSGG9s.png">    </a> 
-<a href="http://i.imgur.com/Muc4nmw.png"><img src="http://i.imgur.com/Muc4nmws.png">    </a>
-<a href="http://i.imgur.com/3uxu40d.png"><img src="http://i.imgur.com/3uxu40ds.png">    </a>
