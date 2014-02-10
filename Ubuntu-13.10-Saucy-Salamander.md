@@ -1,3 +1,7 @@
+### Binaries
+Check the [releases](https://github.com/xournalpp/xournalpp/releases) page for Saucy binaries.
+
+
 ### Install from Source
 
 First, prepare the operating system with the necessary packages needed. The initial apt-get command will probably take quite a while and use about 500Mb of space (this is because we are installing mathtex, which requires latex, which is quite a large package). If you are space-conscious, just remove the ```mathtex``` package from apt-get and configure without ```--enable-mathtex```.
@@ -35,6 +39,3 @@ sudo cp mathtex.cgi /usr/bin/mathtex-xournalpp.cgi
 ```
 
 I haven't tested mathtex on this install, so if you find discrepancies let me know!
-
-### Binaries
-Currently we have no precompiled binaries. These are coming soon, however.
