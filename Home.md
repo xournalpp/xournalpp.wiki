@@ -8,6 +8,8 @@ Welcome to the xournalpp wiki! Follow the links for specific installation guides
 
 <a href="https://github.com/xournalpp/xournalpp/wiki/Debian-Jessie">Installation on Debian Jessie</a>
 
+<a href="https://github.com/xournalpp/xournalpp/wiki/Debian-Wheezy">Installation on Debian Wheezy</a>
+
 <a href="https://github.com/xournalpp/xournalpp/wiki/Debian-Squeeze">Installation on Debian Squeeze</a>
 
 <a href="https://github.com/xournalpp/xournalpp/wiki/Arch-20131101">Installation on Arch Linux</a>
