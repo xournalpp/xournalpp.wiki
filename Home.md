@@ -62,4 +62,4 @@ automake --add-missing
 
 ### Development
 
-Currently the main endeavour will be to port Xournalpp to GTK3 and eventually produce Mac OS/Windows builds (which may be easier then, because GTK3 contains a lot of things like GTKBuilder, a libglade alternative, that were previously separate). Please refer to issue #4 for details and TODO.
+Currently the main endeavour will be to port Xournalpp to GTK3 and eventually produce Mac OS/Windows builds (which may be easier then, because GTK3 contains a lot of things like GTKBuilder, a libglade alternative, that were previously separate). Please refer to [issue #](https://github.com/xournalpp/xournalpp/issues/4) for details and TODO.
