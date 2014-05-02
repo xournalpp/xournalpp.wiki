@@ -15,10 +15,9 @@ git checkout glib_new
 
 autoreconf
 ./configure --enable-mathtex --disable-libopenjpeg
+make poppler
 make
 ```
-If you encounter a DEPENDENCIES_FLAGS error, replace the ```DEPENDENCIES_CFLAGS``` and ```DEPENDENCIES_LIBS``` in ```src/Makefile.am``` with ```PACKAGE_CFLAGS``` and ```PACKAGE_LIBS```.
-
 Note that this OS provides a choice only between libjpeg-dev and libjpeg-turbo8-dev. There is no libopenjpeg-dev. I tried using libjpeg-turbo8-dev in order to simulate some systems which don't have a libjpeg-dev (independent JPEG) library package (i.e. Arch).
 
 
