@@ -1,5 +1,3 @@
-# Xournal++ static code analyis
-
 On this wiki you can find description and manual to run static code analysis of the Xournal++ project.
 
 Tools which may be used:
