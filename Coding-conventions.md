@@ -25,8 +25,8 @@ All current compiler support these construct, this is the modern equivalent of
 ```
 
 # Code formatting
-## Indention
-* Tabs are used for indention, tabsize is 4.
+## indentation
+* Tabs are used for indentation, tabsize is 4.
 * Curly braces are always placed on a new line and not indented
 * Each if, for, while etc. are followed by curly braces, even if it only contains one line of code (because this is a common case for errors, e.g. search for "Apple goto fail bug")
 * if, for, while etc. are followed by a spac, after the braced there is no space, e.g.
