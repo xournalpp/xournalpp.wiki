@@ -11,6 +11,19 @@ The class- and filename have no prefix, so the filename and classname are the sa
 
 File encoding is always UTF-8, without BOM.
 
+To prevent header files are included twice, each header file should contain as first code line
+
+```cpp
+#pragma once
+```
+All current compiler support these construct, this is the modern equivalent of
+```cpp
+#ifndef MY_FILE_H 
+#define MY_FILE_H
+// some code
+#endif
+```
+
 # Code formatting
 ## Indention
 * Tabs are used for indention, tabsize is 4.
@@ -18,10 +31,24 @@ File encoding is always UTF-8, without BOM.
 ** Each if, for, while etc. are followed by curly braces, even if it only contains one line of code (because this is a common case for errors, e.g. search for "Apple goto fail bug")
 * if, for, while etc. are followed by a spac, after the braced there is no space, e.g.
 
-`if (a != b)
+```cpp
+if (a != b)
 {
     doSomething()
-}`
+}
+```
+* return needs no braces, e.g.
+
+```cpp
+    return a;
+    return a != b;
+```
+**not**
+
+```cpp
+    return (a);
+    return (a != b);
+```
 
 
 # Naming Conventions
