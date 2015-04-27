@@ -60,3 +60,22 @@ Member names contains no prefix, and are written camelCase, starting with a lowe
 
 ## Method names
 Member names contains no prefix, and are written camelCase, starting with a lowercase letter
+
+## Common mistakes, please avoid them
+### check for NULL before delete
+__Wrong:__
+delete NULL is save. http://stackoverflow.com/questions/4190703/is-it-safe-to-delete-a-null-pointer
+But always set the deleted pointer to ```NULL``` after delete, because if a deleted pointer is deleted again, the application may crashes, and because the destructor of the invalid object is called again it crashes in this example on the timer Object. This makes searching for errors hard!
+```cpp
+if (this->timer)
+{
+    delete this->timer;
+}
+```
+
+__Right:__
+Set the pointer to NULL after delete, this method is save, and if this in the destructor of a double deleted object it crashes at the right position (much easier for error searching)
+```cpp
+delete this->timer;
+this->timer = NULL;
+```
