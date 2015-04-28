@@ -47,7 +47,7 @@ if (a != b)
     return (a);
     return (a != b);
 ```
-
+* Line width is 120 chars. The 80 char limit was historical for printing, printing is usually not used any more, and 120 Chars is even on small notebooks or tables readable, so it should be a good compromise.
 
 # Naming Conventions
 ## Class names
