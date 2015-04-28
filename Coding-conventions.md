@@ -1,7 +1,5 @@
 This wiki page describes the Coding Conventions of Xournal++, if you use an IDE, you may find a formatter configuration for your IDE in development/coding-conventions folder in main repo tree. If not, you may create one and push it.
 
-This page is work in Progress, andreasb242, 16.04.2015
-
 # File Conventions
 The files are structured modular in sub folders. Each class consist of two files, a .cpp and a .h file (Even if C++ is used the files are always named .h, not .hpp).
 
@@ -60,6 +58,17 @@ Member names contains no prefix, and are written camelCase, starting with a lowe
 
 ## Method names
 Member names contains no prefix, and are written camelCase, starting with a lowercase letter
+
+## Overload operators
+Please don't use overload operators to extensive. Overload "==", "=" etc. are OK and usual.
+But don't do unexpected things, a bad example I saw on another project:
+```cpp
+MyText x;
+x << "SomeText";
+std::string y;
+y << x;
+```
+This example converts the encoding of the text to another, such Code is really unreadable for other developers.
 
 ## Common mistakes, please avoid them
 ### check for NULL before delete
