@@ -52,6 +52,17 @@ if (a != b)
 * Declare only one variable at once, don't do something like ```int* x, y``` (x is a pointer, y not)
 * Write the * of pointer to the type, e.g. ```int* x```, not ```int *x```
 
+## Documentation
+* Use doxygen / javadoc compatible documentation tags, e.g.
+```cpp
+/**
+ * Documentation of i
+ */
+int i;
+
+```
+
+
 # Naming Conventions
 ## Class names
 Class names contains no prefix, and are written CamelCase, starting with a uppercase latter
