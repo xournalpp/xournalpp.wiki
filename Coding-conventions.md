@@ -49,6 +49,9 @@ if (a != b)
 ```
 * Line width is 120 chars. The 80 char limit was historical for printing, printing is usually not used any more, and 120 Chars is even on small notebooks or tables readable, so it should be a good compromise.
 
+* Declare only one variable at once, don't do something like ```int* x, y``` (x is a pointer, y not)
+* Write the * of pointer to the type, e.g. ```int* x```, not ```int *x```
+
 # Naming Conventions
 ## Class names
 Class names contains no prefix, and are written CamelCase, starting with a uppercase latter
