@@ -64,6 +64,11 @@ int i;
 
 
 # Naming Conventions
+## General
+* Names are CamelCase
+* No underlines are used
+* Do not use unknown short names, e.g. ```int lnWidth``` is not clear without context, but ```int lineWidth``` is clear. Common short names should be used, e.g. ```int dpi``` is Ok, because it's a common shortcut.
+
 ## Class names
 Class names contains no prefix, and are written CamelCase, starting with a uppercase latter
 
