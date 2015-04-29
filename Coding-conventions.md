@@ -90,6 +90,9 @@ y << x;
 This example converts the encoding of the text to another, such Code is really unreadable for other developers.
 
 ## Common mistakes, please avoid them
+### Intialize all members
+All constructors should initialize all members, even if not all are used. If they are initialized in the body or the head makes no difference.
+
 ### check for NULL before delete
 __Wrong:__
 delete NULL is save. http://stackoverflow.com/questions/4190703/is-it-safe-to-delete-a-null-pointer
