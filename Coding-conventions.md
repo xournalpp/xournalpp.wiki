@@ -23,7 +23,7 @@ All current compiler support these construct, this is the modern equivalent of
 ```
 
 # Code formatting
-## indentation
+## Indentation
 * Tabs are used for indentation, tabsize is 4.
 * Curly braces are always placed on a new line and not indented
 * Each if, for, while etc. are followed by curly braces, even if it only contains one line of code (because this is a common case for errors, e.g. search for "Apple goto fail bug")
@@ -38,14 +38,14 @@ if (a != b)
 * return needs no braces, e.g.
 
 ```cpp
-    return a;
-    return a != b;
+return a;
+return a != b;
 ```
 **not**
 
 ```cpp
-    return (a);
-    return (a != b);
+return (a);
+return (a != b);
 ```
 * Line width is 120 chars. The 80 char limit was historical for printing, printing is usually not used any more, and 120 Chars is even on small notebooks or tables readable, so it should be a good compromise.
 
@@ -62,6 +62,99 @@ int i;
 
 ```
 
+## Includes
+
+Includes should be sorted. General idea is that they should be sorted alphabetically in some groups (from the top):
+- for `cpp` files corresponding `h` header
+- local headers (from the same dir)
+- from other dirs (absolute paths)
+- Xournal++ utils
+- internally included libraries (such as poppler)
+- external libraries (such as boost, glib)
+- std libraries
+
+If there's long list, these groups should be divided with empty line:
+````cpp
+#include "Control.h"
+
+#include "ExportHandler.h"
+#include "LoadHandler.h"
+#include "PrintHandler.h"
+
+#include "cfg.h"
+#include "gui/Cursor.h"
+(...)
+#include "undo/RemoveLayerUndoAction.h"
+#include "view/DocumentView.h"
+
+#include <config.h>
+#include <CrashHandler.h>
+#include <serializing/ObjectInputStream.h>
+#include <Stacktrace.h>
+#include <XInputUtils.h>
+
+#include <boost/locale.hpp>
+#include <boost/filesystem.hpp>
+namespace bf = boost::filesystem;
+
+#include <glib/gi18n-lib.h>
+#include <gtk/gtk.h>
+
+#include <vector>
+using namespace std;
+````
+
+But for short lists, they can be divided for internl and external only preserving sorting:
+````cpp
+#include "ShapeRecognizer.h"
+
+#include "CircleRecognizer.h"
+#include "Inertia.h"
+#include "ShapeRecognizerResult.h"
+#include "model/Stroke.h"
+
+#include <boost/format.hpp>
+#include <math.h>
+#include <string.h>
+````
+
+Also namespace declarations may be included near corresponding includes, or under includes block.
+
+If there are larger library blocks, they can be divided too:
+````cpp
+#include <gtk/gtk.h>
+
+#include <boost/locale.hpp>
+#include <boost/algorithm/string/predicate.hpp>
+#include <boost/filesystem.hpp>
+namespace bf = boost::filesystem;
+
+#include <string>
+#include <iostream>
+using namespace std;
+````
+
+## Header header
+Every header should start with general info comment:
+````cpp
+/*
+ * Xournal++
+ *
+ * [Header description]
+ *
+ * @author Xournal++ Team
+ * https://github.com/xournalpp/xournalpp
+ *
+ * @license GNU GPLv2 or later
+ */
+````
+
+If some header is written from sratch by some person, they should mark it like that:
+````cpp
+ * @author [Name] <[email]>
+ * https://github.com/xournalpp/xournalpp
+````
+Where email is not mandatory. If someone edits such file in significant way, he should add himself to authors list.
 
 # Naming Conventions
 ## General
@@ -93,7 +186,7 @@ This example converts the encoding of the text to another, such Code is really u
 ### Intialize all members
 All constructors should initialize all members, even if not all are used. If they are initialized in the body or the head makes no difference.
 
-### check for NULL before delete
+### Check for NULL before delete
 __Wrong:__
 delete NULL is save. http://stackoverflow.com/questions/4190703/is-it-safe-to-delete-a-null-pointer
 But always set the deleted pointer to ```NULL``` after delete, because if a deleted pointer is deleted again, the application may crashes, and because the destructor of the invalid object is called again it crashes in this example on the timer Object. This makes searching for errors hard!
