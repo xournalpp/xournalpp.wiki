@@ -62,6 +62,8 @@ int i;
 
 ```
 
+* Add a space after __//__ on single line comments, e.g. ```// This is a comment```
+
 ## Includes
 
 Includes should be sorted. General idea is that they should be sorted alphabetically in some groups (from the top):
