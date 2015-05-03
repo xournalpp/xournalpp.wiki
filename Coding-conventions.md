@@ -182,6 +182,10 @@ y << x;
 ```
 This example converts the encoding of the text to another, such Code is really unreadable for other developers.
 
+## TODO Comments
+Try to avoid unclear TODO comments, e.g. ```TODO streams``` is really unclear.
+If there is a TODO which really should be done write a sentence or two what should be done why.
+
 ## Common mistakes, please avoid them
 ### Intialize all members
 All constructors should initialize all members, even if not all are used. If they are initialized in the body or the head makes no difference.
