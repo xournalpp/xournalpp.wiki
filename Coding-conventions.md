@@ -1,20 +1,20 @@
 This wiki page describes the Coding Conventions of Xournal++, if you use an IDE, you may find a formatter configuration for your IDE in development/coding-conventions folder in main repo tree. If not, you may create one and push it.
 
 # File Conventions
-The files are structured modular in sub folders. Each class consist of two files, a .cpp and a .h file (Even if C++ is used the files are always named .h, not .hpp).
+The files are structured modular in subfolders. Each class consist of two files, a .cpp and a .h file (even if C++ is used, the files are always named .h, not .hpp).
 
-if there is a small helper class (less than 100 lines of code) it may also be placed in the Parent class file.
+If there is a small helper class (less than 100 lines of code) it may also be placed in the Parent class file.
 
 The class- and filename have no prefix, so the filename and classname are the same.
 
 File encoding is always UTF-8, without BOM.
 
-To prevent header files are included twice, each header file should contain as first code line
+To prevent including header files twice, each one should contain as first code line
 
 ```cpp
 #pragma once
 ```
-All current compiler support these construct, this is the modern equivalent of
+All current compilers support this construct. This is the modern equivalent of
 ```cpp
 #ifndef MY_FILE_H 
 #define MY_FILE_H
@@ -27,7 +27,7 @@ All current compiler support these construct, this is the modern equivalent of
 * Tabs are used for indentation, tabsize is 4.
 * Curly braces are always placed on a new line and not indented
 * Each if, for, while etc. are followed by curly braces, even if it only contains one line of code (because this is a common case for errors, e.g. search for "Apple goto fail bug")
-* if, for, while etc. are followed by a spac, after the braced there is no space, e.g.
+* if, for, while etc. are followed by a space, after the braced there is no space, e.g.
 
 ```cpp
 if (a != b)
@@ -135,6 +135,9 @@ namespace bf = boost::filesystem;
 #include <iostream>
 using namespace std;
 ````
+
+## Namespaces
+`using namespace` constructs shouldn't be used if there's no need for it, especially `using namespace std;` as it can lead to unexpected behavior. Instead please declare this kind of usage with e.g. `using std::string;`.
 
 ## Header header
 Every header should start with general info comment:
