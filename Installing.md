@@ -49,9 +49,47 @@ Here is the process of building with CMake:
    - **TEST** – optional features of CppUnit tests
    - **PATH** – here you can specify alternative location of these binaries
 
+   Some of these categories, or some single settings can be unavailable from beginning – they may depend on some other config flags (ie. to enable entire `TEST` group, firstly you have to enable `ENABLE_CPPUNIT`)
+
    It's worth mentioning, that there are also some hidden options, which are shown when `Advanced` is checked. However they shouldn't be modified, if you don't know what you're really changing – it can result in unexpected behavior – please don't report bugs if you've made such changes.
 
-4. TODO
+   After making all changes you should click `Generate` button to generate Makefiles. In console you can see all configuration steps and at the ending some general info about used features.
+
+   Now you can close cmake-gui.
+
+4. Now it's time for real building :)
+
+   To do this you have just to execute ````make```` in build directory. You can also specify single target:
+   - **xournalpp** – main executable (found in `build/src` dir)
+   - **xournal-thumbnailer** – thumbnailer used to extract thumbnails from .xoj files (found in `build/src/xoj-preview-extractor`)
+   - **xournalpp-test** – CppUnit testing binary, which should be executed after any kind of source edit (found in `build/test`)
+   
+   Other binary targets are used for internal building support:
+   - **xournalpp-core** – used by `xournalpp` and `xournalpp-test` targets
+   - **util** – util static library (from path `src/util`) used by `xournalpp` and `xournalpp-test` targets
+   - **poppler** – static poppler library
+   - **mathtex-xournalpp.cgi** – when `ENABLE_MATHTEX`; binary used by Xournal++ to generate MathTeX images
+
+   If you have multicore processor you can build with `make -jN` where N is number of simultaneous jobs. Please keep in mind, that building poppler with this setting may lead to some errors, so it's better to do it this way:
+
+   ````bash
+   make poppler
+   make -jN
+   ````
+
+5. To install entire package execute:
+   
+   ````bash
+   sudo make install
+   ````
+
+   It'll install all needed files (of course without `xournalpp-test`) including translations, all needed resources and mathtex if enabled.
+
+   To install Xournal++ desktop files (including thumbnail generator) execute:
+
+   ````bash
+   sudo make desktop-install
+   ````
 
 ## Autotools
 TODO
