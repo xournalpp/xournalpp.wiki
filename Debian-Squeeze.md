@@ -1,3 +1,5 @@
+# OUTDATED
+
 ### Binaries
 See <a href="https://github.com/xournalpp/xournalpp/releases">releases</a> for Debian binaries.
 
