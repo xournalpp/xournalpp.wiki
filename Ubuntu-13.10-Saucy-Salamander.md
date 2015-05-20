@@ -1,3 +1,5 @@
+# OUTDATED
+
 ### Binaries
 Check the [releases](https://github.com/xournalpp/xournalpp/releases) page for Saucy binaries.
 
