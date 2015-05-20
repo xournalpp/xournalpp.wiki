@@ -1,3 +1,5 @@
+# OUTDATED
+
 ### Install from Source
 
 If you are space-conscious, just remove the configure without ```--enable-mathtex```.
