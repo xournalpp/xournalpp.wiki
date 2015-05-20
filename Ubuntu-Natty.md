@@ -1,3 +1,5 @@
+# OUTDATED
+
 ### Install from Source
 
 This is done in the same manner as <a href="http://github.com/xournalpp/xournalpp/wiki/Mint-15-%28Ubuntu-Raring%29/">Mint-15 (Ubuntu Raring)</a>, but with some minor roadblocks. For the initial apt-get command you may need to update your sources.list file to use the old-releases instead of the standard archive.ubuntu.com because this release is no longer supported. If you are space-conscious, just remove the ```mathtex``` package from apt-get and configure without ```--enable-mathtex```.
