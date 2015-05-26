@@ -47,11 +47,15 @@ Here is the process of building with CMake:
    - **UNSTABLE** – unstable, in development features
    - **DEV** – development options, which in most cases should be leaved as they are
    - **TEST** – optional features of CppUnit tests
+   - **BUILD** – build dependency libraries and link them statically
+   - **EXT** – add dependency basing on precompiled deb packages (UNIX only)
    - **PATH** – here you can specify alternative location of these binaries
 
-   Some of these categories, or some single settings can be unavailable from beginning – they may depend on some other config flags (ie. to enable entire `TEST` group, firstly you have to enable `ENABLE_CPPUNIT`)
+   Some of these categories, or some single settings can be unavailable from beginning – they may depend on some other config flags (ie. to enable entire `TEST` group, first of all you have to enable `ENABLE_CPPUNIT`)
 
    It's worth mentioning, that there are also some hidden options, which are shown when `Advanced` is checked. However they shouldn't be modified, if you don't know what you're really changing – it can result in unexpected behavior – please don't report bugs if you've made such changes.
+
+   All custom options are listed in `README` file under `cmake` directory.
 
    After making all changes you should click `Generate` button to generate Makefiles. In console you can see all configuration steps and at the ending some general info about used features.
 
