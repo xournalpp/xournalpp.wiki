@@ -14,7 +14,7 @@ Now you probably have to choose correct branch. It'd be excellent if there was o
 Currently making any kind of branch list is pretty much impossible, as it's in real mess at the moment. This section will be filled after some cleanup in this matter.
 
 ## CMake
-Newest version (for now `string_new`) of Xournal++ is built using CMake, as it has very convenient and transparent structure comparing with AutoTools. It can still have some issues, but in general it should compile flawlessly.
+Newest version (for now `development`) of Xournal++ is built using CMake, as it has very convenient and transparent structure comparing with AutoTools. It can still have some issues, but in general it should compile flawlessly.
 
 Here is the process of building with CMake:
 
