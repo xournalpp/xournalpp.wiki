@@ -14,7 +14,7 @@ Welcome to the xournalpp wiki! Follow the links for specific installation guides
 
 <a href="https://github.com/xournalpp/xournalpp/wiki/Arch-20131101">Installation on Arch Linux</a>
 
-<a href="https://github.com/xournalpp/xournalpp/wiki/Compilation-for-Mac-OS>Installation on Mac OS</a>
+<a href="https://github.com/xournalpp/xournalpp/wiki/Compilation-for-Mac-OS">Installation on Mac OS</a>
 
 ### Screenshots
 
