@@ -17,7 +17,7 @@ To install and compile xournalpp from source you need the following debian packa
 * libglibmm-2.4-dev
 
 ```bash
-sudo apt-get install pkg-config libgtk2.0-dev libpoppler-dev libpoppler-glib-dev libpoppler-private-dev intltool libglade2-dev librsvg2-dev liblcms2-dev libopenjpeg-dev libjpeg-dev libboost-all-dev dvipng
+sudo apt-get install pkg-config libgtk2.0-dev libpoppler-dev libpoppler-glib-dev libpoppler-private-dev intltool libglade2-dev librsvg2-dev liblcms2-dev libopenjpeg-dev libjpeg-dev libboost-all-dev dvipng libglibmm-2.4-dev
 ```
 I tried to build poppler and boost from source together with xournalpp but it failed every time. Probably because the sources of poppler and boost are too new and you will get problems with other dependencies.
 
