@@ -8,6 +8,8 @@ Welcome to the xournalpp wiki! Follow the links for specific installation guides
 
 <a href="https://github.com/xournalpp/xournalpp/wiki/Debian-Jessie">Installation on Debian Jessie</a>
 
+<a href="https://github.com/xournalpp/xournalpp/wiki/Linux-Mint-Debian-Edition-(Debian-Jessie)-amd64">Installation on Linux Mint Debian Edition (Debian Jessie) amd64</a>
+
 <a href="https://github.com/xournalpp/xournalpp/wiki/Debian-Wheezy">Installation on Debian Wheezy</a>
 
 <a href="https://github.com/xournalpp/xournalpp/wiki/Debian-Squeeze">Installation on Debian Squeeze</a>
