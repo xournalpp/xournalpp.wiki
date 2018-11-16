@@ -153,14 +153,6 @@ Every header should start with general info comment:
  * @license GNU GPLv2 or later
  */
 ````
-
-If some header is written from sratch by some person, they should mark it like that:
-````cpp
- * @author [Name] <[email]>
- * https://github.com/xournalpp/xournalpp
-````
-Where email is not mandatory. If someone edits such file in significant way, he should add himself to authors list.
-
 # Naming Conventions
 ## General
 * Names are CamelCase
@@ -178,14 +170,7 @@ Member names contains no prefix, and are written camelCase, starting with a lowe
 
 ## Overload operators
 Please don't use overload operators to extensive. Overload "==", "=" etc. are OK and usual.
-But don't do unexpected things, a bad example I saw on another project:
-```cpp
-MyText x;
-x << "SomeText";
-std::string y;
-y << x;
-```
-This example converts the encoding of the text to another, such Code is really unreadable for other developers.
+But don't do unexpected things.
 
 ## TODO Comments
 Try to avoid unclear TODO comments, e.g. ```TODO streams``` is really unclear.
