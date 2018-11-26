@@ -1,8 +1,25 @@
 This manual is a draft, and work in progress, if you have the time you may write some paragraphs ;-)
 
 # Introduction
-Xournal++ is a notetaking and PDF annotation tool.
+Xournal++ is a notetaking and PDF annotation tool that is based on Xournal but written from scratch in C++.
 
-It supports pressure sensitive pens (e.g. Wacom) and LaTeX formula entry (selectable at compile time).
+It supports pressure sensitive pens (e.g. Wacom) and LaTeX formula entry (selectable at compile time) as well as a number of other useful features such as text and image input, shape recognition, and layers.
+
+# Menu Entries
+## File
+The **File** menu has the usual entries along with an **Annotate PDF** option which allows you to open a PDF and draw on top, and an **Export PDF** option that allows you to save your document as a PDF.
+
+## Edit
+The **Edit** menu is also pretty standard, with a **Find** function that allows you to search in any text, as well as a **Preferences** dialog.
+
+## View
+
+## Navigation
+
+## Journal
+
+## Tools
+
+## Help
 
 ![](https://github.com/xournalpp/xournalpp/blob/string_new/development/documentation/wiki/Xournalpp.png)
