@@ -1,5 +1,3 @@
-On this page you can find **the most recent** installation manual.
-
 # Installing from source
 In general it's probably the most frequent way you'll install Xournal++, as there are pretty much no recent packages in repositories.
 
@@ -9,12 +7,8 @@ git clone http://github.com/xournalpp/xournalpp.git
 cd xournalpp
 ```
 
-Now you probably have to choose correct branch. It'd be excellent if there was one single version for every configuration, but we're working on it :)
-
-Currently making any kind of branch list is pretty much impossible, as it's in real mess at the moment. This section will be filled after some cleanup in this matter.
-
 ## CMake
-Newest version (for now `development`) of Xournal++ is built using CMake, as it has very convenient and transparent structure comparing with AutoTools. It can still have some issues, but in general it should compile flawlessly.
+Xournal++ is built using CMake, as it has very convenient and transparent structure comparing with AutoTools. It can still have some issues, but in general it should compile flawlessly.
 
 Here is the process of building with CMake:
 
@@ -51,7 +45,7 @@ Here is the process of building with CMake:
    - **EXT** – add dependency basing on precompiled deb packages (UNIX only)
    - **PATH** – here you can specify alternative location of these binaries
 
-   Some of these categories, or some single settings can be unavailable from beginning – they may depend on some other config flags (ie. to enable entire `TEST` group, first of all you have to enable `ENABLE_CPPUNIT`)
+   Some of these categories, or some single settings can be unavailable from beginning – they may depend on some other config flags (i.e., to enable entire `TEST` group, first of all you have to enable `ENABLE_CPPUNIT`)
 
    It's worth mentioning, that there are also some hidden options, which are shown when `Advanced` is checked. However they shouldn't be modified, if you don't know what you're really changing – it can result in unexpected behavior – please don't report bugs if you've made such changes.
 
