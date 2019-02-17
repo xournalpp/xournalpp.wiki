@@ -65,15 +65,8 @@ Here is the process of building with CMake:
    Other binary targets are used for internal building support:
    - **xournalpp-core** – used by `xournalpp` and `xournalpp-test` targets
    - **util** – util static library (from path `src/util`) used by `xournalpp` and `xournalpp-test` targets
-   - **poppler** – static poppler library
-   - **mathtex-xournalpp.cgi** – when `ENABLE_MATHTEX`; binary used by Xournal++ to generate MathTeX images
 
-   If you have multicore processor you can build with `make -jN` where N is number of simultaneous jobs. Please keep in mind, that building poppler with this setting may lead to some errors, so it's better to do it this way:
-
-   ````bash
-   make poppler
-   make -jN
-   ````
+   If you have multicore processor you can build with `make -jN` where N is number of simultaneous jobs.
 
 5. To install entire package execute:
    
