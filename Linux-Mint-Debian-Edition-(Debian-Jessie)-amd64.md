@@ -1,3 +1,7 @@
+# OUTDATED?
+
+TODO: someone should check and merge this dependency list into `readme/LinuxBuild.md`...
+
 # Dependencies
 To install and compile xournalpp from source you need the following debian packages:
 
@@ -23,13 +27,12 @@ I tried to build poppler and boost from source together with xournalpp but it fa
 
 I am not sure if every package is really needed because I tried a lot. Possibly it is enough to have the libs of poppler and boost installed. Please check it out and edit this page.
 
-# Intall
+# Install
 So if you have installed the packages from above you can run `cmake` with the default properties to compile xournalpp.
  
 ```bash
 git clone http://github.com/xournalpp/xournalpp
 cd xournalpp
-git checkout development
 mkdir build
 cd build
 cmake .. # or use cmake-gui .. to customize your build more comfortable
