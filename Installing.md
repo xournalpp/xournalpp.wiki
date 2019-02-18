@@ -7,6 +7,10 @@ git clone http://github.com/xournalpp/xournalpp.git
 cd xournalpp
 ```
 
+## Dependencies
+
+`readme/LinuxBuild.md` and other files try to document the dependencies: please update these files if you can.
+
 ## CMake
 Xournal++ is built using CMake, as it has very convenient and transparent structure comparing with AutoTools. It can still have some issues, but in general it should compile flawlessly.
 
