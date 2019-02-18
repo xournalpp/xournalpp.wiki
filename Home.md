@@ -12,3 +12,8 @@ or follow the links for specific installation guides (some of which are out of d
 <a href="http://i.imgur.com/awHSGG9.png"><img src="http://i.imgur.com/awHSGG9s.png">    </a> 
 <a href="http://i.imgur.com/Muc4nmw.png"><img src="http://i.imgur.com/Muc4nmws.png">    </a>
 <a href="http://i.imgur.com/3uxu40d.png"><img src="http://i.imgur.com/3uxu40ds.png">    </a>
+
+
+### Manual
+
+Please help us write a <a href="https://github.com/xournalpp/xournalpp/wiki/Manual">Software manual</a> in wiki form.
