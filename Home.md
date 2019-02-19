@@ -1,6 +1,6 @@
 Welcome to the xournalpp wiki!
 
-See generic <a href="https://github.com/xournalpp/xournalpp/wiki/Install">Installation instructions</a> from source,
+See generic <a href="https://github.com/xournalpp/xournalpp/wiki/Installing">Installation instructions</a> from source,
 or follow the links for specific installation guides (some of which are out of date).
 
 <a href="https://github.com/xournalpp/xournalpp/wiki/Linux-Mint-Debian-Edition-(Debian-Jessie)-amd64">Installation on Linux Mint Debian Edition (Debian Jessie) amd64</a>
