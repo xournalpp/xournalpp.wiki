@@ -31,6 +31,8 @@ Here is the process of building with CMake:
 
    This command will generate all needed Makefiles in `build` directory.
 
+   If this is failing on Ubuntu/Debian, even with `libpoppler-private-dev` installed, try changing the `POPPLER_INCLUDE_DIR` cmake option from `"POPPLER_INCLUDE_DIR-NOTFOUND"` to `"/usr/include/poppler"`. This is easy to do with `cmake-gui` as below.
+
 3. If you'd like to customize Xournal++ configuration you can tinker with cmake `-D` parameter, but it's much more convenient to execute:
 
    ````bash
