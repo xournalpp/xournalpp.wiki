@@ -16,4 +16,4 @@ or follow the links for specific installation guides (some of which are out of d
 
 ### Manual
 
-Please help us write a <a href="https://github.com/xournalpp/xournalpp/wiki/Manual">Software manual</a> in wiki form.
+Please help us write a <a href="https://github.com/xournalpp/xournalpp/wiki/User-Manual">Software manual</a> in wiki form.
