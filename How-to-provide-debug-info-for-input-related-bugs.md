@@ -2,7 +2,7 @@ Please follow these steps to provide information required to solve input related
 
 1. Clone the source code with the appropriate branch:
 ```
-git clone https://github.com/Techniux/xournalpp -b fix-input
+git clone https://github.com/LittleHuba/xournalpp -b fix-input
 cd xournalpp
 mkdir build && cd build
 ```
