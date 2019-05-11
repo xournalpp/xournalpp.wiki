@@ -1,11 +1,11 @@
-This manual is a draft, and work in progress, if you have the time you may write some paragraphs ;-)
+This manual is a draft and a work in progress. If you have the time you can help write some paragraphs ;-)
 
 # Introduction
 Xournal++ is a notetaking and PDF annotation tool that is based on Xournal but written from scratch in C++, using GTK3 instead of GTK2.
 
-It supports pressure sensitive pens (e.g. Wacom) and LaTeX formula entry (selectable at compile time) as well as a number of other useful features such as text and image input, shape recognition, and layers.
+It supports pressure sensitive pens (e.g. Wacom), text input, image input, LaTeX formula entry as well as a number of other useful features such as shape recognition and layers.
 
-Feel free to report any bugs you encounter on our [Issue Tracker](https://github.com/xournalpp/xournalpp/issues). You're also welcome to [submit pull requests](https://github.com/xournalpp/xournalpp/pulls).
+Feel free to report any bugs you encounter or make feature requestss on our [Issue Tracker](https://github.com/xournalpp/xournalpp/issues). You're also welcome to [submit pull requests](https://github.com/xournalpp/xournalpp/pulls).
 
 # General Usage
 
@@ -14,6 +14,38 @@ A typical Xournal++ workflow looks like the following:
 2. Annotate or markup the document using one of the tools in the toolbar, such as the Stroke tool, the Text tool, or the Image tool.
 3. Save periodically.
 4. If needed, export the document as a PDF file.
+
+# Tools
+## Handwriting Tools
+### Pen
+
+The **Pen** tool allows you to draw lines on the document. It supports mouse input, as well as pressure-sensitive styluses (e.g. with a graphics tablet).
+
+### Highlighter
+
+### Eraser
+
+The **Eraser** tool can remove strokes or parts of strokes. It has three modes:
+1. **Standard**: remove parts of strokes that the cursor moves over.
+2. **Whiteout**: paint a white stroke.
+3. **Delete Stroke**: remove the entirety of any stroke that the cursor touches.
+
+## Object Tools
+### Text
+
+### Image
+
+### LaTeX
+
+## Selection and Movement Tools
+
+### Selection
+
+### Vertical Space
+
+### Hand
+
+## Snapping
 
 # Menu Entries
 ## File
@@ -27,6 +59,7 @@ The **Edit** menu is also pretty standard, with a **Find** function that allows 
 ## Navigation
 
 ## Journal
+The **Journal** menu allows you to configure settings for the document that is currently being edited.
 
 ## Tools
 
