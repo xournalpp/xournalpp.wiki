@@ -1,6 +1,6 @@
-# OUTDATED?
+# Note: Outdated
 
-TODO: someone should check and merge this dependency list into `readme/LinuxBuild.md`...
+This page has been superceded by [`readme/LinuxBuild.md`](https://github.com/xournalpp/xournalpp/blob/master/readme/LinuxBuild.md).
 
 # Dependencies
 To install and compile xournalpp from source you need the following debian packages:
