@@ -30,3 +30,5 @@ cmake -UDEBUG_INPUT_GDK_PRINT_EVENTS -UDEBUG_INPUT ..
 ```
 
 7. Attach the files `debug_input.log` and `debug_gdk_input.log`, found in your current working directory, to the bug report
+
+8. Attach the output of the command `xinput list` if you use X.org (respectively `libinput list-devices` if you use Wayland)
