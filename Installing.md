@@ -3,7 +3,7 @@ In general it's probably the most frequent way you'll install Xournal++, as ther
 
 First of all you should clone this repository:
 ```bash
-git clone http://github.com/xournalpp/xournalpp.git
+git clone https://github.com/xournalpp/xournalpp.git
 cd xournalpp
 ```
 
@@ -12,28 +12,28 @@ cd xournalpp
 `readme/LinuxBuild.md` and other files try to document the dependencies: please update these files if you can.
 
 ## CMake
-Xournal++ is built using CMake, as it has very convenient and transparent structure comparing with AutoTools. It can still have some issues, but in general it should compile flawlessly.
+Xournal++ is built using CMake.
 
 Here is the process of building with CMake:
 
-1. Create build directory – here will be placed all build files (except of poppler) without making mess in main repo:
+1. Create the build directory – this is where all of the build files will be placed.
 
    ````bash
    mkdir build
    cd build
    ````
 
-2. For basic configuration it's all what you have to do:
+2. You can generate the basic configuration with
 
    ````bash
    cmake ..
    ````
 
-   This command will generate all needed Makefiles in `build` directory.
-
    If this is failing on Ubuntu/Debian, even with `libpoppler-private-dev` installed, try changing the `POPPLER_INCLUDE_DIR` cmake option from `"POPPLER_INCLUDE_DIR-NOTFOUND"` to `"/usr/include/poppler"`. This is easy to do with `cmake-gui` as below.
 
-3. If you'd like to customize Xournal++ configuration you can tinker with cmake `-D` parameter, but it's much more convenient to execute:
+   This will cause install commands (see step 4) to install `/usr` folders by default (requires root). You can install to a local directory such as `~/.local` by setting `cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/.local`
+
+3. If you'd like to customize Xournal++ configuration you can tinker with cmake `-D` parameter, but it's much more convenient to execute
 
    ````bash
    cmake-gui ..
@@ -53,17 +53,17 @@ Here is the process of building with CMake:
 
    Some of these categories, or some single settings can be unavailable from beginning – they may depend on some other config flags (i.e., to enable entire `TEST` group, first of all you have to enable `ENABLE_CPPUNIT`)
 
-   It's worth mentioning, that there are also some hidden options, which are shown when `Advanced` is checked. However they shouldn't be modified, if you don't know what you're really changing – it can result in unexpected behavior – please don't report bugs if you've made such changes.
+   It's worth mentioning that there are also some hidden options that are shown when `Advanced` is checked. However, don't modify them if you don't know what they can do, or else it will result in unexpected behavior (please don't report bugs if you've made such changes or you've been specifically asked to in a bug report).
 
    All custom options are listed in `README` file under `cmake` directory.
 
-   After making all changes you should click `Generate` button to generate Makefiles. In console you can see all configuration steps and at the ending some general info about used features.
+   After making all changes you should click `Generate` button to generate Makefiles. In the console you can see all configuration steps and at the ending some general info about used features.
 
    Now you can close cmake-gui.
 
 4. Now it's time for real building :)
 
-   To do this you have just to execute ````make```` in build directory. You can also specify single target:
+   To do this you have just to execute `cmake --build` in the build directory. You can also specify a specific target using `cmake --build . --target <target>`:
    - **xournalpp** – main executable (found in `build/src` dir)
    - **xournal-thumbnailer** – thumbnailer used to extract thumbnails from .xoj files (found in `build/src/xoj-preview-extractor`)
    - **xournalpp-test** – CppUnit testing binary, which should be executed after any kind of source edit (found in `build/test`)
@@ -74,19 +74,15 @@ Here is the process of building with CMake:
 
    If you have multicore processor you can build with `make -jN` where N is number of simultaneous jobs.
 
-5. To install entire package execute:
+5. To install entire package execute, you first need to compile it:
    
    ````bash
-   sudo make install
+   cmake --build .
    ````
 
-   It'll install all needed files (of course without `xournalpp-test`) including translations, all needed resources and mathtex if enabled.
+   Then you can install it with (if you need sudo, be careful--it may create files with root permissions in the build directory)
+   ```bash
+   cmake --build . --target install
+   ```
 
-   To install Xournal++ desktop files (including thumbnail generator) execute:
-
-   ````bash
-   sudo make desktop-install
-   ````
-
-## Autotools
-TODO
+   It'll install all needed files (of course without `xournalpp-test`) including desktop files and translations.
