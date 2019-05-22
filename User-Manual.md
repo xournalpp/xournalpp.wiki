@@ -33,9 +33,21 @@ The **Eraser** tool can remove strokes or parts of strokes. It has three modes:
 ## Object Tools
 ### Text
 
+The **Text** tool inserts text (objects) onto the document. To do so, click anywhere on the document to begin editing. Any existing text objects can be altered by clicking on them with the text tool.
+
+A text object's color and font can be customized by clicking the corresponding buttons in the toolbar.
+
 ### Image
 
+The **Image** button inserts an image onto the document. Clicking on the Image button will bring up a file dialog, which will allow you to choose which image you want to insert.
+
+An image can be repositioned or resized with one of the selection tools.
+
 ### LaTeX
+
+The **LaTeX** button inserts a LaTeX formula onto the document. Note that the LaTeX feature requires a working version of LaTeX to be installed on your computer (specifically, the feature needs to be able to call `pdflatex`).
+
+Clicking on the LaTeX button will bring up a dialog which will allow you to type in a formula. A preview will be displayed in the center of the dialog, which will updating as you type and indicate whether your formula is valid. Once you are done, you can click the OK button to insert the LaTeX onto the document; the rendered formula will appear at the top-left corner of the current page.
 
 ## Selection and Movement Tools
 
