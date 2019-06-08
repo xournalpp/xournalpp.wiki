@@ -197,3 +197,13 @@ Set the pointer to NULL after delete, this method is save, and if this in the de
 delete this->timer;
 this->timer = NULL;
 ```
+### Using auto everywhere
+While the `auto` type of C++ is very handy, developers tend to abuse it. C++ is a strongly typed language and hence by using this type the developer instructs the compiler to determine the type of the variable at compilation time.
+
+This does not directly lead to problems, as the compiler is able to know about the correct type of the variable. The problems come along the way. Refactoring parts of the code may lead to bugs that occur in positions that should normally not be influenced by the changes. There may also occur bugs that fly by the compiler and won't even raise a warning but still cause problems during execution of the code.
+
+To avoid these problems do only use the `auto` type when creating new objects using the following statement:
+
+```
+auto pointer = new Object();
+```
