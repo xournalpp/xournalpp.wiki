@@ -248,6 +248,14 @@ MyObj getMyObject(){
     myobj.initMayThrow(); //no memory leak, simple stack unwinding
     return myobj; // fast because of copy elision
 }
+
+int main() {
+    MyObj const& myobj1 = getMyObject(); Life time extension of temporary, legal, same as:
+    MyObj const myobj2 = getMyObject(); Copy elision,
+
+    MyObj&& myobj3 = getMyObject(); Non const lifetime extension of temporary, in this case same as:
+    MyObj myobj3 = getMyObject(); Copy elision, very fast
+}
 ```
 
 #### Set pointer to `nullptr` after delete
