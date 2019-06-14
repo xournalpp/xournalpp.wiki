@@ -177,22 +177,89 @@ Try to avoid unclear TODO comments, e.g. ```TODO streams``` is really unclear.
 If there is a TODO which really should be done write a sentence or two what should be done why.
 
 ## Common mistakes, please avoid them
-### Intialize all members
+### Initialize all members
 All constructors should initialize all members, even if not all are used. If they are initialized in the body or the head makes no difference.
 
-### Check for NULL before delete
-__Wrong:__
-delete NULL is save. http://stackoverflow.com/questions/4190703/is-it-safe-to-delete-a-null-pointer
-But always set the deleted pointer to ```NULL``` after delete, because if a deleted pointer is deleted again, the application may crashes, and because the destructor of the invalid object is called again it crashes in this example on the timer Object. This makes searching for errors hard!
+### Memory 
+#### Avoid to allocate objects on the heap, especially if they are only used locally.
+Using the heap is almost slower than using the stack you also don't need to be aware of memory leaks.
+Only use the heap for big objects, objects with a dynamic size or if you have to expand the lifetime of an object. 
+#### Always try to expand the lifetime with "auto const&" or "auto&&" in combination with copy elision first.
+#### Use RAII containers to manage memory in newly written code like ```std::unique_ptr``` or ```std::shared_ptr```.
+#### Don't use new or delete anymore, because humans make mistakes and forget to delete their objects.
+You'll also always get an memory leak, if a unexpected exception isn't catched in this scope.
+Since Destructors are always called after leaving a scope, RAII memory container will call delete in his destructor even if an exception is thrown.
+
+Examples: 
+
+Wrong:
 ```cpp
-if (this->timer)
 {
-    delete this->timer;
+    auto* ptr = new MySmalHelperObj();
+    myFunMayThrow(); //Memory leak & no call to ~MySmalHelperObj();
+    /*...*/
+    delete ptr; // Explicit call of ~MySmalHelperObj();
 }
 ```
 
-__Right:__
-Set the pointer to NULL after delete, this method is save, and if this in the destructor of a double deleted object it crashes at the right position (much easier for error searching)
+Right & Ok:
+```cpp
+{
+    auto helper_ptr = std::make_unique<MySmalHelperObj>(); //local Stack Object
+    myFunMayThrow();
+    /*...*/
+} // Implicit call of ~std::unique_ptr<MySmalHelperObj>();
+```
+
+Right but better:
+```cpp 
+{
+    auto helper = MySmalHelperObj(); //local Stack Object
+    myFunMayThrow(); //Memory leak;
+    /*...*/
+} // Implicit call of ~MySmalHelperObj();
+```
+
+Wrong:
+```cpp 
+{
+std::unique_ptr<MyObj> getMyObject(){ //Additionally shows owner change  
+    auto* ptr = new MyObj();
+    ptr->initMayThrow(); //memory leak
+    return ptr;
+}
+```
+
+Right & OK:
+``` cpp 
+{
+std::unique_ptr<MyObj> getMyObject(){
+    auto ptr = std::make_unique<MyObj>();
+    ptr->initMayThrow(); //no memory leak
+    return ptr; // no move at an exception, automatic dtor call
+}
+```
+
+Right but better:
+``` cpp 
+{
+MyObj getMyObject(){
+    auto myobj = MyObj();
+    myobj.initMayThrow(); //no memory leak, simple stack unwinding
+    return myobj; // fast because of copy elision
+}
+```
+
+#### Set pointer to `nullptr` after delete
+Since calling delete on a `nullptr` is valid, but calling it at a previously deleted pointer is undefined behaviour you should set the pointer to `nullptr`. Not doing this makes the search for errors difficult, because the application doesn't have to crash.
+
+```cpp
+if (this->timer)
+{
+    delete this->timer; May call ctor twice -> undefined
+}
+```
+To avoid this, set the pointer to `nullptr`:
 ```cpp
 delete this->timer;
 this->timer = NULL;
