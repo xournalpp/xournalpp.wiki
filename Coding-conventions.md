@@ -250,11 +250,11 @@ MyObj getMyObject(){
 }
 
 int main() {
-    MyObj const& myobj1 = getMyObject(); Life time extension of temporary, legal, same as:
-    MyObj const myobj2 = getMyObject(); Copy elision,
+    MyObj const& myobj1 = getMyObject(); // Life time extension of temporary, legal, same as:
+    MyObj const myobj2 = getMyObject(); // Copy elision,
 
-    MyObj&& myobj3 = getMyObject(); Non const lifetime extension of temporary, in this case same as:
-    MyObj myobj3 = getMyObject(); Copy elision, very fast
+    MyObj&& myobj3 = getMyObject(); // Non const lifetime extension of temporary, in this case same as:
+    MyObj myobj3 = getMyObject(); // Copy elision, very fast
 }
 ```
 
