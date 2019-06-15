@@ -30,6 +30,8 @@ Instead of letting the developers configure their format function, we provide a 
 Clang-format is mostly IDE and platform independent, it is also supported by mostly every IDE.
 
 This will reduce merge conflicts due different formatting.
+We also don't accept PR's if the format of your changed files is wrong, 
+so before a pull request, clang-format must be used.
 
 We provide the .clang-format property file in the project root.
 Clang-format is a platform and IDE independent tool from the LLVM Compiler Infrastructure project.
