@@ -23,7 +23,15 @@ All current compilers support this construct. This is the modern equivalent of
 ```
 
 # Code formatting
-Use clang-format for code formatting, we provide a .clang-format property file in the project root.
+## Use clang-format
+Developers tend to use the automatic format functions of their IDE's, those aren't configured the same way other developers configured theirs, and they even differ between your own workstations.
+
+Instead of letting the developers configure their format function, we provide a clang-format configuration file.
+Clang-format is mostly IDE and platform independent, it is also supported by mostly every IDE.
+
+This will reduce merge conflicts due different formatting.
+
+We provide the .clang-format property file in the project root.
 Clang-format is a platform and IDE independent tool from the LLVM Compiler Infrastructure project.
 You can download it from here: https://llvm.org
 For further information take a look at https://clang.llvm.org/docs/ClangFormat.html
