@@ -23,6 +23,11 @@ All current compilers support this construct. This is the modern equivalent of
 ```
 
 # Code formatting
+Use clang-format for code formatting, we provide a .clang-format property file in the project root.
+Clang-format is a platform and IDE independent tool from the LLVM Compiler Infrastructure project.
+You can download it from here: https://llvm.org
+For further information take a look at https://clang.llvm.org/docs/ClangFormat.html
+
 ## Indentation
 * Tabs are used for indentation, tabsize is 4.
 * Curly braces are always placed on a new line and not indented
