@@ -189,7 +189,7 @@ Only use the heap for big objects, objects with a dynamic size or if you have to
 Note: be very careful with pointers to objects from C library dependencies. For example, GLib/GTK implements its own reference counting mechanism and may not be compatible with STL smart pointers. Additionally, a object from a C library may require specific new/destroy method pairs for allocation and deallocation (e.g. `cairo_surface_create`/`cairo_surface_destroy`). For such objects, you will need to implement a custom deleter in order to use a STL smart pointer.
 #### Don't use new or delete anymore, because humans make mistakes and forget to delete their objects.
 You'll also always get an memory leak, if a unexpected exception isn't catched in this scope.
-Since Destructors are always called after leaving a scope, RAII memory container will call delete in his destructor even if an exception is thrown.
+Since dtor's are always called after leaving a scope, RAII memory container will call delete in his dtor even if an exception is thrown.
 
 Examples: 
 
@@ -203,7 +203,7 @@ Wrong:
 }
 ```
 
-Right & Ok:
+Right & ok:
 ```cpp
 {
     auto helper_ptr = std::make_unique<MySmalHelperObj>(); //local Stack Object
@@ -216,7 +216,7 @@ Right but better:
 ```cpp 
 {
     auto helper = MySmalHelperObj(); //local Stack Object
-    myFunMayThrow(); //Memory leak;
+    myFunMayThrow(); //No memory leak;
     /*...*/
 } // Implicit call of ~MySmalHelperObj();
 ```
@@ -224,7 +224,7 @@ Right but better:
 Wrong:
 ```cpp 
 {
-std::unique_ptr<MyObj> getMyObject(){ //Additionally shows owner change  
+MyObj* getMyObject(){  
     auto* ptr = new MyObj();
     ptr->initMayThrow(); //memory leak
     return ptr;
@@ -234,7 +234,7 @@ std::unique_ptr<MyObj> getMyObject(){ //Additionally shows owner change
 Right & OK:
 ``` cpp 
 {
-std::unique_ptr<MyObj> getMyObject(){
+std::unique_ptr<MyObj> getMyObject(){ //Additionally shows owner change
     auto ptr = std::make_unique<MyObj>();
     ptr->initMayThrow(); //no memory leak
     return ptr; // no move at an exception, automatic dtor call
@@ -247,7 +247,7 @@ Right but better:
 MyObj getMyObject(){
     auto myobj = MyObj();
     myobj.initMayThrow(); //no memory leak, simple stack unwinding
-    return myobj; // fast because of copy elision
+    return myobj; // fast because of copy elision (no copy)
 }
 
 int main() {
