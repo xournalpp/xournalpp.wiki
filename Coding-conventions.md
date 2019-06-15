@@ -186,6 +186,7 @@ Using the heap is almost slower than using the stack you also don't need to be a
 Only use the heap for big objects, objects with a dynamic size or if you have to expand the lifetime of an object. 
 #### Always try to expand the lifetime with "auto const&" or "auto&&" in combination with copy elision first.
 #### Use RAII containers to manage memory in newly written code like ```std::unique_ptr``` or ```std::shared_ptr```.
+Note: be very careful with pointers to objects from C library dependencies. For example, GLib/GTK implements its own reference counting mechanism and may not be compatible with STL smart pointers. Additionally, a object from a C library may require specific new/destroy method pairs for allocation and deallocation (e.g. `cairo_surface_create`/`cairo_surface_destroy`). For such objects, you will need to implement a custom deleter in order to use a STL smart pointer.
 #### Don't use new or delete anymore, because humans make mistakes and forget to delete their objects.
 You'll also always get an memory leak, if a unexpected exception isn't catched in this scope.
 Since Destructors are always called after leaving a scope, RAII memory container will call delete in his destructor even if an exception is thrown.
