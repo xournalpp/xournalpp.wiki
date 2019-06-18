@@ -40,7 +40,7 @@ For further information take a look at https://clang.llvm.org/docs/ClangFormat.h
 
 You can quickly reformat all your changed lines with:
 
-git diff -U0 --no-color \<PR start hash\> HEAD | clang-format-diff-8 -i -p1
+`git diff -U0 --no-color <PR start hash> HEAD | clang-format-diff-8 -i -p1`
 
 ## Indentation
 * Tabs are used for indentation, tabsize is 4.
