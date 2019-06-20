@@ -24,6 +24,8 @@ All current compilers support this construct. This is the modern equivalent of
 
 # Code formatting
 ## Use clang-format
+_Currently we are using version 8. Check your usual installation options first then see the download area at https://llvm.org/  (note the Ubuntu Apt and Win sections)._
+
 Developers tend to use the automatic format functions of their IDE's, those aren't configured the same way other developers configured theirs, and they even differ between your own workstations.
 
 Instead of letting the developers configure their format function, we provide a clang-format configuration file.
@@ -35,7 +37,6 @@ so before a pull request, clang-format must be used.
 
 We provide the .clang-format property file in the project root.
 Clang-format is a platform and IDE independent tool from the LLVM Compiler Infrastructure project.
-You can download it from here: https://llvm.org
 For further information take a look at https://clang.llvm.org/docs/ClangFormat.html
 
 You can quickly reformat all your changed lines with:
