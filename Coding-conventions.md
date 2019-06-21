@@ -43,6 +43,13 @@ You can quickly reformat all your changed lines with:
 
 `git diff -U0 --no-color <PR start hash> HEAD | clang-format-diff-8 -i -p1`
 
+Or use git-clang-format (see `git-clang-format-8 -h`). Uses include:
+
+*  to reformat your git staged changes **before** you commit them: `git-clang-format-8`
+*  to reformat your changed lines going back to a certain commit: `git-clang-format-8 Commit_name_or_Hash`
+
+_Note: You may need to specify the git-clang binary ( or link git-clang-8 to git-clang)_
+
 ## Indentation
 * Tabs are used for indentation, tabsize is 4.
 * Each if, for, while etc. are followed by curly braces, even if it only contains one line of code (because this is a common case for errors, e.g. search for "Apple goto fail bug")
