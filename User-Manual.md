@@ -1,22 +1,43 @@
 This manual is a draft and a work in progress. If you have the time you can help write some paragraphs ;-)
 
 # Introduction
-Xournal++ is a notetaking and PDF annotation tool that is based on Xournal but written from scratch in C++, using GTK3 instead of GTK2.
-
-It supports pressure sensitive pens (e.g. Wacom), text input, image input, LaTeX formula entry as well as a number of other useful features such as shape recognition and layers.
+Xournal++ is a notetaking and PDF annotation tool that is based on Xournal but written from scratch in C++, using GTK3 instead of GTK2. It supports pressure sensitive pens (e.g. Wacom), text input, image input, LaTeX formula entry as well as a number of other useful features such as shape recognition and layers.
 
 Feel free to report any bugs you encounter or make feature requestss on our [Issue Tracker](https://github.com/xournalpp/xournalpp/issues). You're also welcome to [submit pull requests](https://github.com/xournalpp/xournalpp/pulls).
 
-# General Usage
+# Getting Started
+
+When you first open up Xournal++, you will see a new, blank document. You can immediately start adding to the document, or you can load an existing one with the `File > Open` menu option.
+
+## General Usage
 
 A typical Xournal++ workflow looks like the following:
 1. Use the `File` menu to load an existing Xournal++ project, create a new document, or load a PDF file.
 2. Annotate or markup the document using one of the tools in the toolbar, such as the Stroke tool, the Text tool, or the Image tool.
 3. Save periodically.
-4. If needed, export the document as a PDF file.
+4. If needed, export the document as a PDF file by selecting `File > Export as PDF` in the menu.
+
+Once you are ready to begin editing a document, you can draw strokes and add objects using some of the [tools described below](#tools).
+
+If you need more space, you can add more pages using one of the `Journal > ...` options or by right clicking a page in the Page Panel (in the default layout, it is on the left side of the program).
+
+## Customization
+
+Xournal++ is highly customizable and has many configurable settings. You can edit the settings by selecting `Edit > Preferences` from the menu.
+
+For example:
+* You can try enabling the optional "Experimental Input System" (in the `Input System` tab), which fixes many input-related issues and is a better experience overall.
+* You can customize mouse/stylus/touchscreen controls.
+* You can edit how Xournal++'s interface is organized in the `View` tab.
+* You can adjust zoom and layout settings.
+
+Additionally, you can also edit how Xournal++'s interace is organized (e.g. where buttons are, where the panels should be located) by selecting one of the options in `View > Toolbars`.
 
 # Tools
 ## Handwriting Tools
+
+The handwriting tools allow you to write on the document using a mouse or a pressure-sensitive stylus. There are three such tools: **Pen**, **Highlighter**, and **Eraser**.
+
 ### Pen
 
 The **Pen** tool allows you to draw lines on the document. It supports mouse input, as well as pressure-sensitive styluses (e.g. with a graphics tablet).
@@ -29,6 +50,29 @@ The **Eraser** tool can remove strokes or parts of strokes. It has three modes:
 1. **Standard**: remove parts of strokes that the cursor moves over.
 2. **Whiteout**: paint a white stroke.
 3. **Delete Stroke**: remove the entirety of any stroke that the cursor touches.
+
+### Colors and Thickness
+
+The **Pen** and **Highlighter** tools can be used to draw strokes of different colors and thicknesses.
+
+To change the color of any selected stroke or any future strokes you draw, click on one of the color buttons (in the default layout, the color buttons are at the right side of the toolbar second from the top). Besides the preset color buttons, you can also set a custom color by clicking on the **Select color** button.
+
+To change the thickness, press one of the thickness buttons (in the default layout, they are to the left of the color buttons).
+
+It is also possible to automatically fill in the area enclosed by a stroke; this **Fill Mode** can be toggled by selecting the paint bucket icon (in the default layout, it is to the left of the color buttons).
+
+### Shapes
+
+The **Pen** and **Highlighter** tool can also draw shapes instead of strokes. In the default layout, you can find the **Shapes Toggle Menu** to the right of the **Text Tool** (the big "T"). The Shapes Toggle Menu will have a dropdown arrow on its right. After selecting one of the shape modes in the menu, the Pen and Highlighter will place down the selected shape instead of strokes.
+
+The selectable shapes are:
+
+* **Draw Rectangle**: Draws a rectangle.
+* **Draw Circle**: Draws a circle.
+* **Draw Arrow**: Draws an arrow from the initial point of contact to wherever you finish the stroke.
+* **Draw Line**: Draws a line.
+* **Draw Coordinate System**: Draws an "L" shape.
+* **Stroke Recognizer**: After you finish the stroke, it will attempt to convert the stroke into one of the shape types above (it will leave the stroke as-is if it cannot).
 
 ## Object Tools
 ### Text
