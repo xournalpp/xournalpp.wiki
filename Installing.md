@@ -86,3 +86,15 @@ Here is the process of building with CMake:
    ```
 
    It'll install all needed files (of course without `xournalpp-test`) including desktop files and translations.
+
+# Building a pull request
+
+First, you need to find the URL of the repository of the PR. You can do this by going to the PR page and looking for `XXX wants to merge N commits into xournalpp:master from YYY`. The `YYY` part should have the format `Username:Branchname`.
+
+Then, you can checkout the PR with
+```bash
+git clone https://github.com/Username/xournalpp -b Branchname
+```
+where you will need to replace `Username` and `Branchname` with the ones you just found.
+
+Afterwards, you can compile and install Xournal++ like above.
