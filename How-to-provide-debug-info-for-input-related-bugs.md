@@ -17,7 +17,7 @@ cmake --build .
 ```
 4. Run Xournal++ from the console (!) and follow the steps to reproduce the error (Try to do as few steps as possible)
 ```
-./src/xournalpp &> debug_input.log
+./src/xournalpp > debug_input.log 2>&1
 ```
 5. Build Xournal++ once again with the following command:
 ```
@@ -26,7 +26,7 @@ cmake --build .
 ```
 6. Run Xournal++ from the console (!) and follow the steps to reproduce the error (Try to do as few steps as possible)
 ```
-./src/xournalpp &> debug_gdk_input.log
+./src/xournalpp > debug_gdk_input.log 2>&1
 ```
 7. Unset the debug flags (you may want to compile again afterwards if you don't want to see the debug output):
 ```
