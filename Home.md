@@ -4,6 +4,8 @@ Welcome to the xournalpp wiki!
 
 We currently have a work-in-progress [User Manual](https://github.com/xournalpp/xournalpp/wiki/User-Manual). Any contributions to the manual are welcome!
 
+There is also an [FAQ](https://github.com/xournalpp/xournalpp/wiki/Frequently-Asked-Questions) that you may want to see if you have an issue.
+
 ### Compilation and Installation
 
 See the generic [Installation instructions](https://github.com/xournalpp/xournalpp/wiki/Installing) for building from source. Consult the files in the [readme folder](https://github.com/xournalpp/xournalpp/blob/master/readme) for platform-specific build instructions.
