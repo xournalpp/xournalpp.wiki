@@ -24,7 +24,7 @@ All current compilers support this construct. This is the modern equivalent of
 
 # Code formatting
 ## Use clang-format
-_Currently we are using version 8. Check your usual installation options first then see the download area at https://llvm.org/  (note the Ubuntu Apt and Win sections)._
+_Currently we are using version 9. Check your usual installation options first then see the download area at https://llvm.org/  (note the Ubuntu Apt and Win sections)._
 
 Developers tend to use the automatic format functions of their IDE's, those aren't configured the same way other developers configured theirs, and they even differ between your own workstations.
 
@@ -41,23 +41,22 @@ For further information take a look at https://clang.llvm.org/docs/ClangFormat.h
 
 You can quickly reformat all your changed lines with:
 
-`git diff -U0 --no-color <PR start hash> HEAD | clang-format-diff-8 -i -p1`
+`git-clang-format-9 Commit_name_or_Hash`, make sure, your changes are staged and not committed.
 
-Or use git-clang-format (see `git-clang-format-8 -h`). Uses include:
+Example:
 
-*  to reformat your git staged changes **before** you commit them: `git-clang-format-8`
-*  to reformat your changed lines going back to a certain commit: `git-clang-format-8 Commit_name_or_Hash`
+`git-clang-format-9 HEAD~6` will reformat only the changes made in the last 6 commits. 
+
 
 _Note: You may need to specify the git-clang binary ( or link git-clang-8 to git-clang)_
 
 ## Indentation
-* Tabs are used for indentation, tabsize is 4.
+* Spaces are used for indentation, indentation is 4 spaces.
 * Each if, for, while etc. are followed by curly braces, even if it only contains one line of code (because this is a common case for errors, e.g. search for "Apple goto fail bug")
 * if, for, while etc. are followed by a space, after the braced there is no space, e.g.
 
 ```cpp
-if (a != b)
-{
+if (a != b) {
     doSomething()
 }
 ```
@@ -94,76 +93,56 @@ int i;
 
 Includes should be sorted. General idea is that they should be sorted alphabetically in some groups (from the top):
 - for `cpp` files corresponding `h` header
-- local headers (from the same dir)
-- from other dirs (absolute paths)
-- Xournal++ utils
-- internally included libraries (such as poppler)
-- external libraries (such as boost, glib)
 - std libraries
+- external libraries (such as boost, glib, poppler, gtk)
+- from other dirs absolute paths / Xournal++ utils
+- local headers (from the same dir)
 
 If there's long list, these groups should be divided with empty line:
 ````cpp
 #include "Control.h"
 
-#include "ExportHandler.h"
-#include "LoadHandler.h"
-#include "PrintHandler.h"
+#include <ctime>
+...
+#include <utility>
 
-#include "cfg.h"
-#include "gui/Cursor.h"
-(...)
-#include "undo/RemoveLayerUndoAction.h"
+#include <boost/filesystem.hpp>
+#include <boost/locale.hpp>
+#include <gio/gio.h>
+#include <glib/gstdio.h>
+#include <gtk/gtk.h>
+
+#include "gui/TextEditor.h"
+#include "gui/XournalView.h"
+...
+#include "gui/toolbarMenubar/model/ToolbarData.h"
+#include "gui/toolbarMenubar/model/ToolbarModel.h"
+#include "jobs/AutosaveJob.h"
+#include "jobs/BlockingJob.h"
+...
+#include "util/cpp14memory.h"
 #include "view/DocumentView.h"
+#include "view/TextView.h"
+#include "xojfile/LoadHandler.h"
 
-#include <config.h>
-#include <CrashHandler.h>
-#include <serializing/ObjectInputStream.h>
-#include <Stacktrace.h>
-#include <XInputUtils.h>
+#include "CrashHandler.h"
+#include "FullscreenHandler.h"
+#include "LatexController.h"
+...
+#include "UndoRedoController.h"
+#include "Util.h"
+#include "XojMsgBox.h"
+#include "config-dev.h"
+#include "config-features.h"
+#include "config.h"
+#include "i18n.h"
 
-#include <boost/locale.hpp>
-#include <boost/filesystem.hpp>
-namespace bf = boost::filesystem;
-
-#include <glib/gi18n-lib.h>
-#include <gtk/gtk.h>
-
-#include <vector>
-using namespace std;
-````
-
-But for short lists, they can be divided for internl and external only preserving sorting:
-````cpp
-#include "ShapeRecognizer.h"
-
-#include "CircleRecognizer.h"
-#include "Inertia.h"
-#include "ShapeRecognizerResult.h"
-#include "model/Stroke.h"
-
-#include <boost/format.hpp>
-#include <math.h>
-#include <string.h>
-````
-
-Also namespace declarations may be included near corresponding includes, or under includes block.
-
-If there are larger library blocks, they can be divided too:
-````cpp
-#include <gtk/gtk.h>
-
-#include <boost/locale.hpp>
-#include <boost/algorithm/string/predicate.hpp>
-#include <boost/filesystem.hpp>
-namespace bf = boost::filesystem;
-
-#include <string>
-#include <iostream>
+namespace fs = boost::filesystem;
 using namespace std;
 ````
 
 ## Namespaces
-`using namespace` constructs shouldn't be used if there's no need for it, especially `using namespace std;` as it can lead to unexpected behavior. Instead please declare this kind of usage with e.g. `using std::string;`.
+using directives and declarations like `using namespace ns_name` and `using ns_name::name` are undesirable in headers. Same for namespace alias definitions.
 
 ## Header header
 Every header should start with general info comment:
