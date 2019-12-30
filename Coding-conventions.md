@@ -160,30 +160,38 @@ Every header should start with general info comment:
 ````
 # Naming Conventions
 ## General
-* Names are CamelCase
+* Names are CamelCase (namespaces, classes, structs, enums, etc.)
+* Members are camelBack
+* Functions are camelBack
 * No underlines are used
-* Do not use unknown short names, e.g. ```int lnWidth``` is not clear without context, but ```int lineWidth``` is clear. Common short names should be used, e.g. ```int dpi``` is Ok, because it's a common shortcut.
 
-## Class names
-Class names contains no prefix, and are written CamelCase, starting with a uppercase latter
+* Use short concise names - as short as possible as long as necessary
+** E.g. do not use unknown abbreviations like ```int lnWidth```, which is not clear without context, but ```int lineWidth``` is clear.
+**Common short names should be used, e.g. ```int dpi``` is Ok, because it is well known.
 
-## Member names
-Member names contains no prefix, and are written camelCase, starting with a lowercase letter
+## Classes, structs and namespaces
+shall not contain prefixes or suffixes, and are written CamelCase, starting with a *uppercase* letter
 
-## Method names
-Member names contains no prefix, and are written camelCase, starting with a lowercase letter
+## Members and Functions
+shall not contain prefixes or suffixes, and are written camelBack, starting with a *lowercase* letter
 
 ## Overload operators
 Please don't use overload operators to extensive. Overload "==", "=" etc. are OK and usual.
 But don't do unexpected things.
 
 ## TODO Comments
-Try to avoid unclear TODO comments, e.g. ```TODO streams``` is really unclear.
+Try to avoid unclear TODO comments, e.g. ```// TODO streams``` is really unclear.
+
+Always write your name or the name of the relevant persons behind the todo, eg. ```// Todo (John Doe, Fred Doe) ...```
+
 If there is a TODO which really should be done write a sentence or two what should be done why.
+
+Open an issue for Todo's.
 
 ## Common mistakes, please avoid them
 ### Initialize all members
-All constructors should initialize all members, even if not all are used. If they are initialized in the body or the head makes no difference.
+All constructors should initialize all members, even if not all are used. Initialize them in the body.
+Use lambdas or inline/constexpr functions to initialize post evaluated variables.
 
 ### Memory 
 #### Avoid to allocate objects on the heap, especially if they are only used locally.
