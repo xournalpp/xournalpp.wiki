@@ -33,6 +33,21 @@ For example:
 
 Additionally, you can also edit how Xournal++'s interace is organized (e.g. where buttons are, where the panels should be located) by selecting one of the options in `View > Toolbars`.
 
+The configuration files are generally located at `$HOME/.xournalpp` on Linux:
+ * `toolbar.ini` - it's possible to create new toolbars layouts manually and precisely.
+ * `colornames.ini` - in case you've added custom colors in your toolbar, you can add a label to them following this format:
+   
+   ```
+   [custom]
+   ff00ff=4bit Magenta
+   ff00bb=Hot pink
+   ff0000=4bit Red
+   ...
+   ```
+   Note that this *six-hex-digits* format does not include the `0x` prefix, which is actually mandatory for `toolbar.ini`.
+   
+   Example: `COLOR(0xff00bb)`
+
 # Tools
 ## Handwriting Tools
 
