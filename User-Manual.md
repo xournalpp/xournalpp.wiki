@@ -118,6 +118,19 @@ Clicking on the LaTeX button will bring up a dialog which will allow you to type
 
 ## Snapping
 
+# Audio Recording and Playback
+
+* Go to `Edit > Preferences > Audio Recording` and set the `Audio Folder` as well as the appropriate `Input Device` and `Output Device`.
+* If you need to edit the recording audio gain, take a look at the preferences tab mentioned above.
+
+**Please test this new feature in advance before relying on it to work. It could contain undiscovered bugs specific to some hardware or software that we have not tested.**
+
+## Usage
+
+To record audio, first press the **Start/Stop Recording** button (icon: a solid red circle). Recording will begin when you create the next stroke or object and will stop when the button is pressed again. The audio playback will be attached to that object.
+
+To playback audio, use the `Play Object` tool and click on the object for which you recorded audio. You can pause and stop the playback of the audio with the buttons next to the recording button in the toolbar.
+
 # Menu Entries
 ## File
 The **File** menu has the usual entries along with an **Annotate PDF** option which allows you to open a PDF and draw on top, and an **Export PDF** option that allows you to save your document as a PDF.
