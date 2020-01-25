@@ -63,7 +63,7 @@ Here is the process of building with CMake:
 
 4. Now it's time for real building :)
 
-   To do this you have just to execute `cmake --build` in the build directory. You can also specify a specific target using `cmake --build . --target <target>`:
+   To do this you have just to execute `cmake --build .` in the build directory. You can also specify a specific target using `cmake --build . --target <target>`:
    - **xournalpp** – main executable (found in `build/src` dir)
    - **xournal-thumbnailer** – thumbnailer used to extract thumbnails from .xoj files (found in `build/src/xoj-preview-extractor`)
    - **xournalpp-test** – CppUnit testing binary, which should be executed after any kind of source edit (found in `build/test`)
