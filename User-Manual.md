@@ -105,7 +105,7 @@ An image can be repositioned or resized with one of the selection tools.
 ### LaTeX
 
 The **LaTeX** button inserts a LaTeX formula onto the document. Note that the LaTeX feature requires a working version of LaTeX to be installed on your computer (specifically, the feature needs to be able to call `pdflatex`). In addition, LaTeX `standalone` package needs to be installed, which typically requires installation of `texlive-latex-extra`.  On Ubuntu or similar Linux systems this means
-````
+```
 sudo apt-get texlive-latex-extra
 ```
 For other operating systems you will need to consult your LaTeX installation manual on how to add the `standalone` package.
