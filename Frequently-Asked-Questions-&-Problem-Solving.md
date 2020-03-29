@@ -26,7 +26,7 @@ xinput list
 xinput map-to-output <device_id> <display_name>
 ```
 ### On my Windows machine connecting to an WQHD monitor causes Xournalpp to draw on a wrong position.
-This is a known issue: [#1801](#1801), [#1773](#1773)
+This is a known issue: [#1801](../../issues/#1801), [#1773](../../issues/#1773)
 This seems to caused by a custom zoom factor set in the windows display settings.
 Try to set both monitors to the same scaling.
 We know, this is only a workaround and we work on a solution.
