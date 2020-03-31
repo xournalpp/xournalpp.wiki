@@ -3,7 +3,7 @@ This manual is a draft and a work in progress. If you have the time you can help
 # Introduction
 Xournal++ is a notetaking and PDF annotation tool that is based on Xournal but written from scratch in C++, using GTK3 instead of GTK2. It supports pressure sensitive pens (e.g. Wacom), text input, image input, LaTeX formula entry as well as a number of other useful features such as shape recognition and layers.
 
-Feel free to report any bugs you encounter or make feature requestss on our [Issue Tracker](https://github.com/xournalpp/xournalpp/issues). You're also welcome to [submit pull requests](https://github.com/xournalpp/xournalpp/pulls).
+Feel free to report any bugs you encounter or make feature requests on our [Issue Tracker](https://github.com/xournalpp/xournalpp/issues). You're also welcome to [submit pull requests](https://github.com/xournalpp/xournalpp/pulls).
 
 # Getting Started
 
@@ -31,7 +31,7 @@ For example:
 * You can edit how Xournal++'s interface is organized in the `View` tab.
 * You can adjust zoom and layout settings.
 
-Additionally, you can also edit how Xournal++'s interace is organized (e.g. where buttons are, where the panels should be located) by selecting one of the options in `View > Toolbars`.
+Additionally, you can also edit how Xournal++'s interface is organized (e.g. where buttons are, where the panels should be located) by selecting one of the options in `View > Toolbars`.
 
 The configuration files are generally located at `$HOME/.xournalpp` on Linux:
  * `toolbar.ini` - it's possible to create new toolbars layouts manually and precisely.
@@ -87,6 +87,7 @@ The selectable shapes are:
 * **Draw Arrow**: Draws an arrow from the initial point of contact to wherever you finish the stroke.
 * **Draw Line**: Draws a line.
 * **Draw Coordinate System**: Draws an "L" shape.
+* **Draw Spline**: Draws a spline through the knots you set by clicking or click-dragging. In the latter case the spline will be smooth at the corresponding knot and tangent to the direction you set. 
 * **Stroke Recognizer**: After you finish the stroke, it will attempt to convert the stroke into one of the shape types above (it will leave the stroke as-is if it cannot).
 
 ## Object Tools
