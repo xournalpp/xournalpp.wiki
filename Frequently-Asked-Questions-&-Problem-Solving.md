@@ -30,3 +30,17 @@ This is a known issue: [#1801](../issues/1801), [#1773](../issues/1773)
 This seems to caused by a custom zoom factor set in the windows display settings.
 Try to set both monitors to the same scaling.
 We know, this is only a workaround and we work on a solution.
+
+## Misc
+
+### Is there a dark theme?
+
+Xournal++ defers handling of dark themes to GTK.
+
+On Linux, you can use set the environment variable `GTK_THEME` to a desired dark theme before launching Xournal++, edit `.gtkrc`, or use a theme that is dark by design.
+
+On Windows, the default Adwaita theme that is distributed with the official Xournal++ Windows installer comes with dark theme enabled. You can enable it by creating a file called `etc\gtk-3.0\settings.ini` inside of the Xournal++ installation folder, with the following contents:
+```ini
+[Settings]
+gtk-application-prefer-dark-theme=1
+```
