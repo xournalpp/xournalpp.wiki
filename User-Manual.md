@@ -105,13 +105,13 @@ An image can be repositioned or resized with one of the selection tools.
 
 ### LaTeX
 
-The **LaTeX** button inserts a LaTeX formula onto the document. Note that the LaTeX feature requires a working version of LaTeX to be installed on your computer (specifically, the feature needs to be able to call `pdflatex`). In addition, LaTeX `standalone` package needs to be installed, which typically requires installation of `texlive-latex-extra`.  On Ubuntu or similar Linux systems this means
+The **LaTeX** button inserts a LaTeX formula onto the document. Note that the LaTeX feature requires a working version of LaTeX to be installed on your computer (specifically, the feature needs to be able to call `pdflatex`). In addition, LaTeX `standalone` package needs to be installed, which typically requires installation of `texlive-latex-extra` or `texlive-standalone`.  On Ubuntu or similar Linux systems this means
 ```
 sudo apt-get texlive-latex-extra
 ```
-For other operating systems you will need to consult your LaTeX installation manual on how to add the `standalone` package.
+For other operating systems you will need to consult your LaTeX installation manual on how to add the `standalone` LaTeX package.
 
-Clicking on the LaTeX button will bring up a dialog which will allow you to type in a formula. A preview will be displayed in the center of the dialog, which will updating as you type and indicate whether your formula is valid. Once you are done, you can click the OK button to insert the LaTeX onto the document; the rendered formula will appear at the top-left corner of the current page. The formula is now a graphical object; it can be selected, moved and scaled as desired, but in the current version of `xournal++` its LaTeX code cannot be edited and modified - if you need to change something, you have to delete the object and create a new one.
+Clicking on the LaTeX button will bring up a dialog which will allow you to type in a formula. A preview will be displayed in the center of the dialog, which will updating as you type and indicate whether your formula is valid. Once you are done, you can click the OK button to insert the LaTeX onto the document; the rendered formula will appear at the center of the current page. The formula can be selected, moved scaled and edited as desired.
 
 ## Selection and Movement Tools
 
