@@ -7,7 +7,7 @@ Feel free to report any bugs you encounter or make feature requests on our [Issu
 
 # Getting Started
 
-When you first open up Xournal++, you will see a new, blank document. You can immediately start adding to the document, or you can load an existing one with the `File > Open` menu option.
+Although Xournal++ is designed to be intuitive and simple to use, we realize that setting it up and getting used to all of the options is non-trivial. Here, we'll briefly outline how Xournal++ is used and how it should be set up. If you're a first time user, we strongly recommend that you read this section in its entirely before using Xournal++.
 
 ## General Usage
 
@@ -15,7 +15,7 @@ A typical Xournal++ workflow looks like the following:
 1. Use the `File` menu to load an existing Xournal++ project, create a new document, or load a PDF file.
 2. Annotate or markup the document using one of the tools in the toolbar, such as the Stroke tool, the Text tool, or the Image tool.
 3. Save periodically.
-4. If needed, export the document as a PDF file by selecting `File > Export as PDF` in the menu.
+4. If needed, export the document as a PDF file by selecting `File > Export as PDF` in the menu. You can also export in more formats or export custom page ranges using `File > Save As...`.
 
 Once you are ready to begin editing a document, you can draw strokes and add objects using some of the [tools described below](#tools).
 
@@ -23,13 +23,39 @@ If you need more space, you can add more pages using one of the `Journal > ...` 
 
 ## Customization
 
-Xournal++ is highly customizable and has many configurable settings. You can edit the settings by selecting `Edit > Preferences` from the menu.
+Xournal++ is highly customizable and has many configurable settings, as it is designed to work on a variety of devices. You can edit the settings by selecting `Edit > Preferences` from the menu.
 
 For example:
 * You can try enabling the optional "Experimental Input System" (in the `Input System` tab), which fixes many input-related issues and is a better experience overall.
 * You can customize mouse/stylus/touchscreen controls.
 * You can edit how Xournal++'s interface is organized in the `View` tab.
 * You can adjust zoom and layout settings.
+
+### Setting up devices
+
+One of the most important settings that you should tweak are the input settings. The options you choose are going to depend on the exact devices that you are using as well as your habits and workflow.
+
+In the `Input System` tab, you should check that your devices are properly detected by Xournal++. If you have the new input system enabled (we strongly recommend that you enable this setting), you will have the capability to assign different devices classes to your detected input devices. For example, if you have a graphical tablet, ensure that your stylus is set to a `Pen` device, not `Disabled` or `Mouses`. Otherwise, your stylus may not work or its pressure sensitivity may be disabled.
+
+If the button settings for your stylus are not working, you may want to enabled `Merge button events with stylus tip events`.
+
+### Default tool buttons
+
+In the `Mouse` and `Stylus` tabs, you can set which tools should be assigned to your button presses. For example, you may want to set the middle mouse button for the mouse to activate the hand tool, or you may want to set one of the stylus buttons to activate the eraser. When a secondary button is pressed, the activate tool will temporarily change to the selected tool until the secondary button is released.
+
+### Touchscreen Configuration
+
+If you have a computer with a touchscreen, you will want to check out the options in the `Touchscreen` tab so that Xournal++ behaves in a way that you expect.
+
+There is a "Touch Workaround" option in the `Touchscreen` tab. By default, Xournal++ will treat touches as scrolling. If you would instead like to use the touchscreen for drawing, you should enable the "Touch Workaround". (Note: in a future version of Xournal++, the "Touch Workaround" will be renamed to "Touch Drawing", as the current "Touch Workaround" has some serious bugs).
+
+### Cursor Configuration
+
+By default, the cursor for the stylus is a 1-pixel wide dot. If you would like to see a bigger cursor, you can enable the `Big cursor for pen` option in the `View` tab.
+
+If you would like to highlight the cursor positions at all times (useful for e.g. giving presentations), you can enable the `Highlight cursor position` option in the `View` tab.
+
+### Toolbar Customization
 
 Additionally, you can also edit how Xournal++'s interface is organized (e.g. where buttons are, where the panels should be located) by selecting one of the options in `View > Toolbars`.
 
