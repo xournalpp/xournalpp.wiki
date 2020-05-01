@@ -31,6 +31,8 @@ xinput list
 # map the pointer devices to the display with:
 xinput map-to-output <device_id> <display_name>
 ```
+This bug is for KDE's wacom-kcm: https://bugs.kde.org/show_bug.cgi?id=419392
+
 ### On my Windows machine connecting to an WQHD monitor causes Xournalpp to draw on a wrong position.
 This is a known issue: [#1801](../issues/1801), [#1773](../issues/1773)
 This seems to caused by a custom zoom factor set in the windows display settings.
