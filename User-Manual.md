@@ -59,7 +59,7 @@ If you would like to highlight the cursor positions at all times (useful for e.g
 
 Additionally, you can also edit how Xournal++'s interface is organized (e.g. where buttons are, where the panels should be located) by selecting one of the options in `View > Toolbars`.
 
-The configuration files are generally located at `$HOME/.xournalpp` on Linux:
+The configuration files are generally located at `$HOME/.xournalpp` or `$HOME/.config/com.github.xournalpp.xournalpp/` on Linux:
  * `toolbar.ini` - it's possible to create new toolbars layouts manually and precisely.
  * `colornames.ini` - in case you've added custom colors in your toolbar, you can add a label to them following this format:
    
