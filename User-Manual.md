@@ -21,6 +21,12 @@ Once you are ready to begin editing a document, you can draw strokes and add obj
 
 If you need more space, you can add more pages using one of the `Journal > ...` options or by right clicking a page in the Page Panel (in the default layout, it is on the left side of the program).
 
+## Scrolling and Annotation
+If you edit and annotate a PDF document you may want to combine the keyboard and a Wacom tablet. In this case
+* use the cursor keys (up, down) for moving up and down in the document while
+* use the Wacom tablet with the stylus to annotate the PDF document.
+Of course you can scroll with the stylus but sometimes you forget to return the focus from the scrollbar back to the document and then the movement of the stylus move the document instead of annotating the document at the Wacom tablet (helpful e.g. on Operating System MacOSX with  Xounral++ - Version 1.0.18). 
+
 ## Customization
 
 Xournal++ is highly customizable and has many configurable settings, as it is designed to work on a variety of devices. You can edit the settings by selecting `Edit > Preferences` from the menu.
