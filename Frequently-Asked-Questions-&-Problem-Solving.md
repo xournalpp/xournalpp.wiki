@@ -39,6 +39,22 @@ This seems to caused by a custom zoom factor set in the windows display settings
 Try to set both monitors to the same scaling.
 We know, this is only a workaround and we work on a solution.
 
+### The Tools set for my Stylus Buttons do not work as expected
+
+Please check your driver setting of [TabletPCButton](https://github.com/linuxwacom/xf86-input-wacom/wiki/xsetwacom#tabletpcbutton) for your stylus with `xsetwacom get <device-id> TabletPCButton`.
+This can be done analogous to: 
+
+```bash
+/h/~ $ xsetwacom --list devices
+Wacom ISDv4 E6 Pen stylus       	id: 13	type: STYLUS    
+Wacom ISDv4 E6 Finger touch     	id: 14	type: TOUCH     
+Wacom ISDv4 E6 Pen eraser       	id: 20	type: ERASER    
+/h/~ $ xsetwacom get 13 TabletPCButton
+on
+```
+In case you also have `on` as a result. Please change your settings under `Edit -> Preferences -> Input System` to set  the `Merge button events with stylus tip events` checkbox.
+
+
 ## Misc
 
 ### Is there a dark theme?
