@@ -114,11 +114,17 @@ The **Pen** and **Highlighter** tool can also draw shapes instead of strokes. In
 
 The selectable shapes are:
 
-* **Draw Rectangle**: Draws a rectangle.
-* **Draw Circle**: Draws a circle.
+* **Draw Rectangle**: Draws a rectangle. Start point is the top-left corner.
+  * Hold `Ctrl` to draw starting from the rectangle's center.
+  * Hold `Shift` to draw a square.
+* **Draw Ellipse**: Draws a ellipse. Start point is the top-left "corner".
+  * Hold `Ctrl` to draw starting from the ellipse's center.
+  * Hold `Shift` to draw a circle.
 * **Draw Arrow**: Draws an arrow from the initial point of contact to wherever you finish the stroke.
 * **Draw Line**: Draws a line.
 * **Draw Coordinate System**: Draws an "L" shape.
+  * Hold `Ctrl` to draw starting from the coordinate system's center (the corner).
+  * Hold `Shift` to draw a coordinate system with the same width and height.
 * **Draw Spline**: Draws a spline through the knots you set by clicking or click-dragging. In the latter case the spline will be smooth at the corresponding knot and tangent to the direction you set. 
 * **Stroke Recognizer**: After you finish the stroke, it will attempt to convert the stroke into one of the shape types above (it will leave the stroke as-is if it cannot).
 
