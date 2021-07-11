@@ -159,6 +159,8 @@ Clicking on the LaTeX button will bring up a dialog which will allow you to type
 
 ### Hand
 
+The **Hand** tool allows you to move the page around when it does not fit your screen (for example, when you have zoomed in or when you have shrunk the Xournal++ window so you cant't see the full contents of the page you are editing). It will be disabled when not needed (when the page already fits the Xournal++ window).
+
 ## Snapping
 
 # Audio Recording and Playback
