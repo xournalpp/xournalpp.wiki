@@ -155,6 +155,14 @@ Clicking on the LaTeX button will bring up a dialog which will allow you to type
 
 ### Selection
 
+Selection tool allows you to select areas or objects, as well as playing objects for which it is possible.
+The dropdown menu in the selection tool allows you to choose between different behaviors:
+
+* **Select rectangle**: the selection tool will select rectangles.
+* **Select area**: the selection tool will select areas drawn freely.
+* **Select object**: objects (strokes, text, TeX objects) that have been created by Xournal++ will be selected when this option is used.
+* **Play object**: if an object is playable and this option is active, it will be played when selected.
+
 ### Vertical Space
 
 ### Hand
