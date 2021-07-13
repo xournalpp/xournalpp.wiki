@@ -167,7 +167,7 @@ The dropdown menu in the selection tool allows you to choose between different b
 
 ### Hand
 
-The **Hand** tool allows you to move the page around when it does not fit your screen (for example, when you have zoomed in or when you have shrunk the Xournal++ window so you cant't see the full contents of the page you are editing). It will be disabled when not needed (when the page already fits the Xournal++ window).
+The **Hand** tool allows you to move the page or pages around when they does not fit your screen (for example, when you have zoomed in or when you have shrunk the Xournal++ window so you can't see the full contents of the page you are editing; or when you are not in presentation mode and not all pages fit the screen). As long as not all pages are in view, the hand tool will work, and it will be disabled when not needed.
 
 ## Snapping
 
