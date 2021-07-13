@@ -172,8 +172,9 @@ The **Hand** tool allows you to move the page around when it does not fit your s
 ## Snapping
 
 Xournal++ supports both grid snapping and rotation snapping. Both are available from the menu, in `Edit > Rotation Snapping` and `Edit > grid Snapping`.
-When rotation snapping is enabled, rotations will snap to each angle which is a multiple of 15 (0, 15, 30, 45 and so on). 
-When snapping is enabled, movements will snap to the grid, whose size can be configured in `Edit > Preferences > Drawing Area`.
+
+* When **rotation snapping** is enabled, rotations will snap to each angle which is a multiple of 15 (0, 15, 30, 45 and so on). 
+* When **grid snapping** is enabled, movements will snap to the grid, whose size can be configured in `Edit > Preferences > Drawing Area`.
 
 Snapping tolerance is a value between zero and one which determines how close to a grid point or fixed angle you need to be for snapping to be triggered: when tolerance is zero, the effect is the same as if snapping were not enabled; when tolerance is one, you cannot put the object between grid points or fixed angles (the object will jump from one point or angle directly to the other). Tolerance to both grid snapping and rotation snapping can also be configured in the drawing area preferences.
 
