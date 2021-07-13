@@ -202,4 +202,9 @@ The **Journal** menu allows you to configure settings for the document that is c
 
 ## Help
 
+The **Help** menu has two entries:
+
+* **Help** opens the manual on your default browser. 
+* **About** pops up a window with information about Xournal++, including its authors, license, and information about the specific build that you are running.
+
 ![](https://github.com/xournalpp/xournalpp/blob/string_new/development/documentation/wiki/Xournalpp.png)
