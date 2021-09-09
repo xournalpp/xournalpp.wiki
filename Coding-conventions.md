@@ -24,7 +24,7 @@ All current compilers support this construct. This is the modern equivalent of
 
 # Code formatting
 ## Use clang-format
-_Currently we are using version 9. Check your usual installation options first then see the download area at https://llvm.org/  (note the Ubuntu Apt and Win sections)._
+_Currently we are using version 12. Check your usual installation options first then see the download area at https://llvm.org/  (note the Ubuntu Apt and Win sections)._
 
 Developers tend to use the automatic format functions of their IDE's, those aren't configured the same way other developers configured theirs, and they even differ between your own workstations.
 
@@ -41,11 +41,11 @@ For further information take a look at https://clang.llvm.org/docs/ClangFormat.h
 
 You can quickly reformat all your changed lines with:
 
-`git-clang-format-9 Commit_name_or_Hash`, make sure, your changes are staged and not committed.
+`git-clang-format Commit_name_or_Hash`, make sure, your changes are staged and not committed.
 
-Example:
+**Example:**
 
-`git-clang-format-9 HEAD~6` will reformat only the changes made in the last 6 commits. 
+`git-clang-format HEAD~6` will reformat only the changes made in the last 6 commits. 
 
 
 _Note: You may need to specify the git-clang binary ( or link git-clang-8 to git-clang)_
