@@ -50,6 +50,34 @@ You can quickly reformat all your changed lines with:
 
 _Note: You may need to specify the git-clang binary ( or link git-clang-8 to git-clang)_
 
+<details><summary>If you are unable to install <code>git-clang-format</code>...</summary>
+
+It is possible to view the results of the pipeline that checks for proper formatting. You can then apply the changes it suggests.
+
+For example:
+
+After submitting a pull request, GitHub shows the results of checks that have been run.
+<details><summary>Click "details" near the "Clang Format" check.</summary>
+
+![Details is located to the right of "Clang Format"](https://user-images.githubusercontent.com/46334387/132760827-ccd37a31-d618-47e8-9092-052aa7967065.png)
+
+</details>
+
+<details><summary>Then, click &ldquo;view more details on Azure Pipelines&rdquo;.</summary>
+
+![Select the clang format section, then the "view more details" link.](https://user-images.githubusercontent.com/46334387/132761529-45fb5ce4-5c30-4943-98cd-468cd96c89d2.png)
+
+</details>
+
+<details><summary>Finally, click "Test for Correct Clang Formatting". Formatting issues should appear under &ldquo;Check for badly formatted modified files&rdquo;.</summary>
+
+![](https://user-images.githubusercontent.com/46334387/132762003-fd09b1a5-b45e-4de0-95b4-be74858a856e.png)
+![](https://user-images.githubusercontent.com/46334387/132762449-aaabe132-f2d7-44a5-a163-55488a83019c.png)
+
+</details>
+
+</details>
+
 ## Indentation
 * Spaces are used for indentation, indentation is 4 spaces.
 * Each if, for, while etc. are followed by curly braces, even if it only contains one line of code (because this is a common case for errors, e.g. search for "Apple goto fail bug")
