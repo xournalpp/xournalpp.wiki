@@ -1,7 +1,7 @@
 ## Autosaves
 ### Where are autosaves located?
 
-There are two possible places. If you were working on an already-existing file, it should be in the same folder as the file, with the same name but `~` added to the end (example: `foo.xopp` is autosaved as `foo.xopp~`. Otherwise, the autosave will be located in `~/.xournalpp/autosave`.
+There are two possible places. If you were working on an already-existing file, it should be in the same folder as the file, with the same name but `~` added to the end (example: `foo.xopp` is autosaved as `foo.xopp~`. Otherwise, the autosave will be located in `~/.xournalpp/autosave` or in `%LOCALAPPDATA%\xournalpp\autosave` on windows.
 
 ## Crashes
 ### Xournal++ crashes when I open the Preferences window
