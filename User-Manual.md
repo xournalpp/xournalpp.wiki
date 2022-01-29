@@ -1,4 +1,4 @@
-**Note: this manual will eventually be replaced by the [guide on the new website.](https://xournalpp.github.io/guide/)**
+**Note: this manual will eventually be replaced by the [guide on the new website.](https://xournalpp.github.io/guide/overview/)**
 
 This manual is a draft and a work in progress. If you have the time you can help write some paragraphs ;-)
 
