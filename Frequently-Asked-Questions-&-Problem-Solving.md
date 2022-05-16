@@ -63,4 +63,4 @@ Xournal++ defers handling of dark themes to GTK.
 
 On Linux, you can use set the environment variable `GTK_THEME` to a desired dark theme before launching Xournal++, edit `.gtkrc`, or use a theme that is dark by design.
 
-On Windows, the default Adwaita theme that is distributed with the official Xournal++ Windows installer comes with dark theme enabled. You can enable it by navigating to %LOCALAPPDATA%\xournalpp\settings.xml, opening the file, scrolling down to the line <property name="darkTheme" value="false"/>, and changing the value from false to true.
+On Windows, the default Adwaita theme that is distributed with the official Xournal++ Windows installer comes with dark theme enabled. You can enable it by navigating to %LOCALAPPDATA%\xournalpp\settings.xml, opening the file, scrolling down to the line ``<property name="darkTheme" value="false"/>``, and changing the value from false to true.
