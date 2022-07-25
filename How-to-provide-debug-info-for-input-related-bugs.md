@@ -6,7 +6,7 @@ git clone https://github.com/xournalpp/xournalpp
 cd xournalpp
 mkdir build && cd build
 ```
-2. (Re)Generate build files with the input debug flags unset:
+2. (Re)Generate build files with the input debug flags set:
 ```
 cmake -UDEBUG_INPUT_GDK_PRINT_EVENTS -UDEBUG_INPUT ..
 ```
