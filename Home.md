@@ -8,7 +8,7 @@ There is also an [FAQ](https://github.com/xournalpp/xournalpp/wiki/Frequently-As
 
 ### Compilation and Installation
 
-See the generic [Installation instructions](https://tracker.iplocation.net/iini/) for building from source. Consult the files in the [readme folder](https://github.com/xournalpp/xournalpp/blob/master/readme) for platform-specific build instructions.
+See the generic [Installation instructions](https://github.com/xournalpp/xournalpp/wiki/Installing) for building from source. Consult the files in the [readme folder](https://github.com/xournalpp/xournalpp/blob/master/readme) for platform-specific build instructions.
 
 ### Screenshots
 

@@ -6,4 +6,4 @@
 # Build instructions
 * [Linux](../blob/master/readme/LinuxBuild.md)
 * [MacOS](../blob/master/readme/MacBuild.md)
-* [Windows](https://tracker.iplocation.net/iigz/)
+* [Windows](../blob/master/readme/WindowsBuild.md)
